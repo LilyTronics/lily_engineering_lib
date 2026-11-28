@@ -1,0 +1,8 @@
+{
+    "app_name": "Lily Engineering Toolbox",
+    "icon_size": 48,
+    "sidebar_color": "#1d3449",
+    "button_color": "#24425c",
+    "button_hover_color": "#2b4f6e",
+    "button_selected_color": "#325c81"
+}
