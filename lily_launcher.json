@@ -11,7 +11,7 @@
 			{
 				"name": "VS Code",
 				"icon": "vs_code.png",
-				"command": "C:\\Workspace\\git_projects\\lily_kicad_lib\\lily_kicad_lib.code-workspace"
+				"command": "C:\\Workspace\\git_projects\\lily_engineering_lib\\lily_engineering_lib.code-workspace"
 			}
 		]
 	},
