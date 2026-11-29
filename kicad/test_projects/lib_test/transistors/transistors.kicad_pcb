@@ -1,0 +1,3231 @@
+(kicad_pcb
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(general
+		(thickness 1.6)
+		(legacy_teardrops no)
+	)
+	(paper "A4")
+	(title_block
+		(title "Transistors")
+		(date "2026-09-26")
+		(rev "1")
+		(comment 1 "-")
+		(comment 2 "-")
+	)
+	(layers
+		(0 "F.Cu" signal)
+		(2 "B.Cu" signal)
+		(13 "F.Paste" user)
+		(15 "B.Paste" user)
+		(5 "F.SilkS" user "F.Silkscreen")
+		(7 "B.SilkS" user "B.Silkscreen")
+		(1 "F.Mask" user)
+		(3 "B.Mask" user)
+		(17 "Dwgs.User" user "User.Drawings")
+		(19 "Cmts.User" user "User.Comments")
+		(25 "Edge.Cuts" user)
+		(27 "Margin" user)
+		(31 "F.CrtYd" user "F.Courtyard")
+		(29 "B.CrtYd" user "B.Courtyard")
+		(35 "F.Fab" user)
+		(33 "B.Fab" user)
+	)
+	(setup
+		(stackup
+			(layer "F.SilkS"
+				(type "Top Silk Screen")
+				(color "White")
+				(material "Liquid Photo")
+			)
+			(layer "F.Paste"
+				(type "Top Solder Paste")
+			)
+			(layer "F.Mask"
+				(type "Top Solder Mask")
+				(color "Green")
+				(thickness 0.01)
+				(material "Liquid Ink")
+				(epsilon_r 3.3)
+				(loss_tangent 0)
+			)
+			(layer "F.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "dielectric 1"
+				(type "core")
+				(thickness 1.51)
+				(material "FR4")
+				(epsilon_r 4.5)
+				(loss_tangent 0.02)
+			)
+			(layer "B.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "B.Mask"
+				(type "Bottom Solder Mask")
+				(color "Green")
+				(thickness 0.01)
+				(material "Liquid Ink")
+				(epsilon_r 3.3)
+				(loss_tangent 0)
+			)
+			(layer "B.Paste"
+				(type "Bottom Solder Paste")
+			)
+			(layer "B.SilkS"
+				(type "Bottom Silk Screen")
+				(color "White")
+				(material "Liquid Photo")
+			)
+			(copper_finish "HAL lead-free")
+			(dielectric_constraints no)
+		)
+		(pad_to_mask_clearance 0)
+		(allow_soldermask_bridges_in_footprints no)
+		(tenting
+			(front yes)
+			(back yes)
+		)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(filling no)
+		(pcbplotparams
+			(layerselection 0x00000000_00000000_55555555_5755f5ff)
+			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
+			(disableapertmacros no)
+			(usegerberextensions no)
+			(usegerberattributes yes)
+			(usegerberadvancedattributes yes)
+			(creategerberjobfile yes)
+			(dashed_line_dash_ratio 12)
+			(dashed_line_gap_ratio 3)
+			(svgprecision 6)
+			(plotframeref no)
+			(mode 1)
+			(useauxorigin no)
+			(pdf_front_fp_property_popups yes)
+			(pdf_back_fp_property_popups yes)
+			(pdf_metadata yes)
+			(pdf_single_document no)
+			(dxfpolygonmode yes)
+			(dxfimperialunits yes)
+			(dxfusepcbnewfont yes)
+			(psnegative no)
+			(psa4output no)
+			(plot_black_and_white yes)
+			(sketchpadsonfab no)
+			(plotpadnumbers no)
+			(hidednponfab no)
+			(sketchdnponfab yes)
+			(crossoutdnponfab yes)
+			(subtractmaskfromsilk no)
+			(outputformat 1)
+			(mirror no)
+			(drillshape 1)
+			(scaleselection 1)
+			(outputdirectory "")
+		)
+	)
+	(footprint "lily_footprints:sot23"
+		(layer "F.Cu")
+		(uuid "09be85e9-76ee-4ca5-b2f9-a272bd741912")
+		(at 114 89)
+		(property "Reference" "Q1001"
+			(at 0 3 180)
+			(layer "F.SilkS")
+			(uuid "a7d3c092-253b-4235-a580-98c597ed107c")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.16)
+				)
+			)
+		)
+		(property "Value" "BC850B"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "569c4b27-cb15-4875-b7ca-c0fe33c4abf6")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/nexperia/BC850B.pdf"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb87242e-2578-4b8b-a1be-8bf274b1c8cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8c7a6cda-010e-4f51-acc8-167876dca1e9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8b78e6a6-db8e-4762-be66-e83b2650d7d5")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Pin_1_mark" "•"
+			(at 2 1.5 180)
+			(layer "F.SilkS")
+			(uuid "30bdd058-2526-4261-bcc5-ec8623ffeb0a")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.16)
+				)
+			)
+		)
+		(property "Status" "Active"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "da9a0b6a-0dae-4f4a-9af5-2a202a577857")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "65971880-f16a-475b-9d89-2763b837f8b9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_ID" "BC850B"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "95858224-e14e-4a62-b995-b8628e8b114f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Lily_ID" "1918-10001"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c5eb6fba-fc98-472e-b6d4-25317ab99b45")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_ID" "NO_ID"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "30fb78ba-8265-417b-87bd-f5dc929ead95")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/76a11b9b-8fec-4362-8d9e-443a4f9dedc1")
+		(sheetname "/")
+		(sheetfile "transistors.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -1.95 -1.7)
+			(end 1.95 1.7)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "c8c127a3-fef8-448e-b58c-ae481ccc8b18")
+		)
+		(fp_line
+			(start -1.4 -0.2)
+			(end -0.8 -0.2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "7cbebfc7-c23d-417f-819e-91cee126a40a")
+		)
+		(fp_line
+			(start -1.4 0.2)
+			(end -1.4 -0.2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e53182ea-8166-450d-a5fa-864c29066b45")
+		)
+		(fp_line
+			(start -0.8 -1.5)
+			(end -0.8 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "37ca7372-5597-4dd2-a294-cc21cf5b5b35")
+		)
+		(fp_line
+			(start -0.8 0.2)
+			(end -1.4 0.2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "8a438aa7-4cb9-497b-8ce1-3823763660c0")
+		)
+		(fp_line
+			(start -0.8 1.5)
+			(end 0.8 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "9224879e-73d2-4947-955c-faa4d6118065")
+		)
+		(fp_line
+			(start 0.8 -1.5)
+			(end -0.8 -1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e7c92b0f-3e04-4211-8436-420cfa47718e")
+		)
+		(fp_line
+			(start 0.8 -0.75)
+			(end 1.4 -0.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "69b29ca9-5c02-44a2-ae17-b4ad9d2035f2")
+		)
+		(fp_line
+			(start 0.8 1.15)
+			(end 1.4 1.15)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ba97eeef-2672-4f1e-a2a7-25dd6b1b93c9")
+		)
+		(fp_line
+			(start 0.8 1.5)
+			(end 0.8 -1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "3ec783a1-6141-4415-8a8d-c62c59d7e567")
+		)
+		(fp_line
+			(start 1.4 -1.15)
+			(end 0.8 -1.15)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "65c591bc-3be2-4447-be29-493fec586012")
+		)
+		(fp_line
+			(start 1.4 -0.75)
+			(end 1.4 -1.15)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "fd485850-d1d6-49a9-bbb0-b9820f3306ac")
+		)
+		(fp_line
+			(start 1.4 0.75)
+			(end 0.8 0.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c6b91e66-1665-4039-8048-17827258981b")
+		)
+		(fp_line
+			(start 1.4 1.15)
+			(end 1.4 0.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "3a293b11-ac78-4b0d-a6a0-92781f763fdd")
+		)
+		(fp_circle
+			(center 0.35 0.95)
+			(end 0.35 0.85)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "4bc2d9de-ec7a-49ad-91af-cc49e851be04")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(uuid "5a41bfb7-884b-40a5-9485-32a316476908")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at 1.25 0.95 90)
+			(size 0.7 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "unconnected-(Q1001-Pad1)")
+			(pintype "passive")
+			(solder_mask_margin 0.05)
+			(solder_paste_margin -0.05)
+			(uuid "ef5b3698-c132-4e50-ad34-83c6165e84f2")
+		)
+		(pad "2" smd rect
+			(at 1.25 -0.95 90)
+			(size 0.7 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "unconnected-(Q1001-Pad2)")
+			(pintype "passive")
+			(solder_mask_margin 0.05)
+			(solder_paste_margin -0.05)
+			(uuid "38c721e8-34d8-437d-8020-683065707eea")
+		)
+		(pad "3" smd rect
+			(at -1.25 0 90)
+			(size 0.7 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "unconnected-(Q1001-Pad3)")
+			(pintype "passive")
+			(solder_mask_margin 0.05)
+			(solder_paste_margin -0.05)
+			(uuid "a4923f0e-ac71-4dc1-9f5c-d607595ea964")
+		)
+		(embedded_fonts no)
+		(model "../3d_models/sot23.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -180)
+			)
+		)
+	)
+	(footprint "lily_footprints:sot23"
+		(layer "F.Cu")
+		(uuid "16939e7a-c741-4755-8403-1793d2548958")
+		(at 124 89)
+		(property "Reference" "Q1007"
+			(at 0 3 0)
+			(layer "F.SilkS")
+			(uuid "022f4674-8f7e-4b84-8b8f-25b40ce673c9")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.16)
+				)
+			)
+		)
+		(property "Value" "MMBT2222AL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "727fdc53-964c-4b31-ab32-0f9fb23889ec")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/onsemi/MMBT2222.pdf"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a68c9077-5f1b-4138-b711-f830407e499e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "41421e53-a97a-4fd0-bdf3-7a5b79f9050c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1710ac4a-8b98-4441-8d57-e935b0053392")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Pin_1_mark" "•"
+			(at 2 1.5 0)
+			(layer "F.SilkS")
+			(uuid "c3d27877-0cfe-4a67-b101-e894141e8e76")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.16)
+				)
+			)
+		)
+		(property "Status" "Active"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dcffb155-da16-4b59-95b5-de44268dc67c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0bcac82b-17c4-4168-a637-dec247c60393")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_ID" "MMBT2222ALT1G"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e8a6df9e-ca86-45f5-9244-66ea3461ed7a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Lily_ID" "1918-10004"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dee59563-d9b4-4ee1-88e8-858e139220c9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_ID" "C82460"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5b198f99-9d46-4c3b-8610-655afd51c63c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/6c10473e-8a4f-457d-b195-dc8c795b49d9")
+		(sheetname "/")
+		(sheetfile "transistors.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -1.95 -1.7)
+			(end 1.95 1.7)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "64eb9021-2113-4425-b10a-21fd96039221")
+		)
+		(fp_line
+			(start -1.4 -0.2)
+			(end -0.8 -0.2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "eb862365-5fc0-4c20-a460-56fff1e2e330")
+		)
+		(fp_line
+			(start -1.4 0.2)
+			(end -1.4 -0.2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "72783b35-1c4f-454a-9bd7-440f8c18a339")
+		)
+		(fp_line
+			(start -0.8 -1.5)
+			(end -0.8 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a8c5139c-ac46-449b-9d74-7692b837983f")
+		)
+		(fp_line
+			(start -0.8 0.2)
+			(end -1.4 0.2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ae3ce570-668e-49fd-b05e-d96bf2daa6c4")
+		)
+		(fp_line
+			(start -0.8 1.5)
+			(end 0.8 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d146e726-7256-4578-82c3-899d9ff2d5f5")
+		)
+		(fp_line
+			(start 0.8 -1.5)
+			(end -0.8 -1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1eaeea47-092d-4c0b-b3a6-d032813413d5")
+		)
+		(fp_line
+			(start 0.8 -0.75)
+			(end 1.4 -0.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "3a053da6-2653-4019-a735-e6af873d69b6")
+		)
+		(fp_line
+			(start 0.8 1.15)
+			(end 1.4 1.15)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a1d9b18f-8d7d-4f01-88a6-a6f5a461cd06")
+		)
+		(fp_line
+			(start 0.8 1.5)
+			(end 0.8 -1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c55f9fec-57cc-435e-851a-6a4569e48312")
+		)
+		(fp_line
+			(start 1.4 -1.15)
+			(end 0.8 -1.15)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6436ab69-1f95-4510-b9fb-60c230a7d5a1")
+		)
+		(fp_line
+			(start 1.4 -0.75)
+			(end 1.4 -1.15)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4a6d66f9-f5e4-40c2-889d-cd4b0b06c85c")
+		)
+		(fp_line
+			(start 1.4 0.75)
+			(end 0.8 0.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "cd497d11-ad21-4054-803d-9de2998f3710")
+		)
+		(fp_line
+			(start 1.4 1.15)
+			(end 1.4 0.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1034d1f4-72f2-463c-b0a4-38f3a7976f44")
+		)
+		(fp_circle
+			(center 0.35 0.95)
+			(end 0.35 0.85)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "dde30615-3517-4762-89a6-a3c9005b1877")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "8537f601-6ee2-4c4c-a115-d03ba340718e")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at 1.25 0.95 90)
+			(size 0.7 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "unconnected-(Q1007-Pad1)")
+			(pintype "passive")
+			(solder_mask_margin 0.05)
+			(solder_paste_margin -0.05)
+			(uuid "6669ec84-9daa-4040-b658-8e4826b7ee2b")
+		)
+		(pad "2" smd rect
+			(at 1.25 -0.95 90)
+			(size 0.7 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "unconnected-(Q1007-Pad2)")
+			(pintype "passive")
+			(solder_mask_margin 0.05)
+			(solder_paste_margin -0.05)
+			(uuid "69d27bb7-ee7f-4444-9f90-79ef047b4072")
+		)
+		(pad "3" smd rect
+			(at -1.25 0 90)
+			(size 0.7 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "unconnected-(Q1007-Pad3)")
+			(pintype "passive")
+			(solder_mask_margin 0.05)
+			(solder_paste_margin -0.05)
+			(uuid "c168e027-7d42-456d-b494-5db4e0e4d5df")
+		)
+		(embedded_fonts no)
+		(model "../3d_models/sot23.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -180)
+			)
+		)
+	)
+	(footprint "lily_footprints:to220f"
+		(layer "F.Cu")
+		(uuid "334420c6-cb8f-47b4-bb1c-bf4456dc038a")
+		(at 178 85.225)
+		(property "Reference" "Q1009"
+			(at 2.54 2.775 0)
+			(layer "F.SilkS")
+			(uuid "5c3a9f50-d145-4383-b588-7266b8a03800")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.16)
+				)
+			)
+		)
+		(property "Value" "BTA206X-800CT"
+			(at 2.54 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4500c1f6-7aea-447a-8df9-0f28a93a347b")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/ween/BTA206X-800CT.pdf"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "26d47a1d-7a89-4466-ab13-298367f57edf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "757792b4-7f99-4ab2-823b-813b4d9d31be")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2ba2cef-1b72-48b4-94e5-e91e1f1e5677")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Status" "Active"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "212f1214-ce3b-4dbc-a434-9a36cf22d7a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "WeEn"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5dde5fda-d19b-4893-bbd5-b949af751679")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_ID" "BTA206X-800CT"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "25dddfb6-7fac-4cea-b9c1-d1b078a33bdc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Lily_ID" "1918-10010"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a8967f7c-8f26-4aa4-b369-5613621095d1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_ID" "NO_ID"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e90d2e90-93d0-4c6d-8549-3f09654292b6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/a38ffbf4-b2ef-4b67-891a-72a8b138a5c0")
+		(sheetname "/")
+		(sheetfile "transistors.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "1")
+			)
+		)
+		(attr through_hole exclude_from_pos_files)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -2.61 -3.25)
+			(end 7.69 1.35)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "cc8cf29a-5dc8-480a-9e62-f09affd367e3")
+		)
+		(fp_rect
+			(start -2.91 -3.5)
+			(end 7.99 1.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "33e6a39f-2a89-4c11-a5f1-b0c02065a63c")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 2.54 -2.3 0)
+			(layer "F.Fab")
+			(uuid "9e0044ba-997e-4119-967f-8ee1f5707175")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+					(bold yes)
+				)
+			)
+		)
+		(pad "1" thru_hole rect
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 1.2)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(Q1009-Pad1)")
+			(pintype "passive")
+			(solder_mask_margin 0.1)
+			(uuid "f9628055-ad4c-4c5d-8cf9-64166c9d8c71")
+		)
+		(pad "2" thru_hole circle
+			(at 2.54 0)
+			(size 2.2 2.2)
+			(drill 1.2)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(Q1009-Pad2)")
+			(pintype "passive")
+			(solder_mask_margin 0.1)
+			(uuid "97326f6c-5b4f-4fd7-9c5c-dd04007fb1ed")
+		)
+		(pad "3" thru_hole circle
+			(at 5.08 0)
+			(size 2.2 2.2)
+			(drill 1.2)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(Q1009-Pad3)")
+			(pintype "passive")
+			(solder_mask_margin 0.1)
+			(uuid "1468ed87-9668-49b4-a152-d998135126ba")
+		)
+		(embedded_fonts no)
+		(model "../3d_models/to220f.step"
+			(offset
+				(xyz 0 0 1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -0)
+			)
+		)
+	)
+	(footprint "lily_footprints:to264"
+		(layer "F.Cu")
+		(uuid "6606eaf1-00aa-4226-b468-8b7072f0a9fc")
+		(at 154 76)
+		(property "Reference" "Q1005"
+			(at 5.45 3 0)
+			(layer "F.SilkS")
+			(uuid "07dbc7d4-ca43-479d-899f-d596db79f547")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.16)
+				)
+			)
+		)
+		(property "Value" "MJL3281A"
+			(at 2.54 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "15471d35-53ac-4a46-bab7-b1a044877cbd")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/onsemi/MJL3281A_MJL1302A.pdf"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "63c96b78-8858-4d9d-b3e7-e49c180f8421")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f9a707b3-3e14-4a67-89f9-3340d026f3fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ab2acce0-7016-43c4-8d12-699758f604bd")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Status" "Active"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0b5702e2-fdd1-4d98-b8c1-9b613f2513b2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Onsemi"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19c1b11b-a71d-463d-8f7f-da55a576b26f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_ID" "MJL3281A"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e149b23-c1b5-4ebf-9b04-7c10e5626ad6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Lily_ID" "1918-10003"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d804ae1b-07bf-4652-998a-3920d5c790a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_ID" "NO_ID"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ab1ab56-d2f3-4768-97f4-1b1260693442")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/540efb7c-5737-421e-8fd8-8b216f5dd995")
+		(sheetname "/")
+		(sheetfile "transistors.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
+		(attr through_hole exclude_from_pos_files)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -4.85 -3.675)
+			(end 15.75 1.725)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "2cebf4ce-2ccd-4391-8095-ec4a01a9e4af")
+		)
+		(fp_rect
+			(start -4.65 -3.475)
+			(end 15.55 1.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "2173539a-8918-4a53-bd6f-2cdb8af63ec7")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 5.4 -2.5 0)
+			(layer "F.Fab")
+			(uuid "3f9abdef-bf22-4403-9d25-81395661a309")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+					(bold yes)
+				)
+			)
+		)
+		(pad "1" thru_hole rect
+			(at 0 0)
+			(size 5 3)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(Q1005-Pad1)")
+			(pintype "passive")
+			(solder_mask_margin 0.1)
+			(uuid "4d191abf-5f54-4e63-b196-eb3f50ba4c2a")
+		)
+		(pad "2" thru_hole oval
+			(at 10.9 0)
+			(size 5 3)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(Q1005-Pad2)")
+			(pintype "passive")
+			(solder_mask_margin 0.1)
+			(uuid "ca1d54c4-087f-47cf-b5d6-7bb3aba05a22")
+		)
+		(pad "3" thru_hole oval
+			(at 5.45 0)
+			(size 5 3)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(Q1005-Pad3)")
+			(pintype "passive")
+			(solder_mask_margin 0.1)
+			(uuid "c7415ba6-54ca-49c5-a3fc-b5e0675feb49")
+		)
+		(embedded_fonts no)
+		(model "../3d_models/to264.step"
+			(offset
+				(xyz 0 0 1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -0)
+			)
+		)
+	)
+	(footprint "lily_footprints:sot23"
+		(layer "F.Cu")
+		(uuid "9a85b0a0-c6e7-4006-97e7-a58afb2717e9")
+		(at 129 89)
+		(property "Reference" "Q1008"
+			(at 0 3 0)
+			(layer "F.SilkS")
+			(uuid "424fdbee-7696-42d6-87b6-b723c24b43e6")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.16)
+				)
+			)
+		)
+		(property "Value" "DMG3406L"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fee6af8b-bc9f-44f2-8bb8-312b5c45a4b4")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/diodes_incorporated/DMG3406L.pdf"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "561ce1d1-ce2d-4ae4-9579-9264a539c65e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e946c312-624e-4b09-bdcd-30245660d439")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "71ab7a8b-a10e-4090-8662-79da6b7abdcb")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Pin_1_mark" "•"
+			(at 2 1.5 0)
+			(layer "F.SilkS")
+			(uuid "72004816-3015-42fc-b623-351523cb0f26")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.16)
+				)
+			)
+		)
+		(property "Status" "Active"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "65d80058-0a74-458a-8d15-a094f6a47242")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "68a1e09c-9bed-408d-a416-e73f45d07c41")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_ID" "DMG3406L"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "239fbc35-f9b2-4fdd-8fc8-739492a3d57c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Lily_ID" "1918-10008"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f92dedcf-19e7-474c-9965-65002149a5c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_ID" "C481695"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e47c88a3-3e3a-4b8c-8cc7-cef5cbb957c4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/41329bdc-2b7d-428f-a5d6-76cd7f0ba643")
+		(sheetname "/")
+		(sheetfile "transistors.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -1.95 -1.7)
+			(end 1.95 1.7)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "18a01a81-bd4b-444e-8e8d-c46a008fe073")
+		)
+		(fp_line
+			(start -1.4 -0.2)
+			(end -0.8 -0.2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "30050b31-9aba-4c7b-82b0-a7260c8d0e69")
+		)
+		(fp_line
+			(start -1.4 0.2)
+			(end -1.4 -0.2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4ea9509f-46dd-4d31-ac52-17f05e5b3dfb")
+		)
+		(fp_line
+			(start -0.8 -1.5)
+			(end -0.8 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5594de4b-b424-407a-a960-e6c8164b287d")
+		)
+		(fp_line
+			(start -0.8 0.2)
+			(end -1.4 0.2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "937aa675-ea75-4d56-bdb5-3127decaa90c")
+		)
+		(fp_line
+			(start -0.8 1.5)
+			(end 0.8 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "2e0a8914-a6c1-4c94-ac30-dc9967c42f2c")
+		)
+		(fp_line
+			(start 0.8 -1.5)
+			(end -0.8 -1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "31711e71-1903-4f4d-9e01-d53c7012311a")
+		)
+		(fp_line
+			(start 0.8 -0.75)
+			(end 1.4 -0.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1312f3bf-8020-4396-a3b9-aeb9c3c98011")
+		)
+		(fp_line
+			(start 0.8 1.15)
+			(end 1.4 1.15)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "80788aac-3be9-4723-871b-233d25fd9848")
+		)
+		(fp_line
+			(start 0.8 1.5)
+			(end 0.8 -1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "acb8c1ed-ac1e-48df-9f40-79adbcd027a9")
+		)
+		(fp_line
+			(start 1.4 -1.15)
+			(end 0.8 -1.15)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "0d915ce3-1623-4a74-9cef-b33252572488")
+		)
+		(fp_line
+			(start 1.4 -0.75)
+			(end 1.4 -1.15)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d5ae0f98-2a75-4e9e-833f-2d93f5d048db")
+		)
+		(fp_line
+			(start 1.4 0.75)
+			(end 0.8 0.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4d7b435d-be60-4974-88a5-2a254522f499")
+		)
+		(fp_line
+			(start 1.4 1.15)
+			(end 1.4 0.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a66c5f16-4580-44be-b378-e9d6015f6a47")
+		)
+		(fp_circle
+			(center 0.35 0.95)
+			(end 0.35 0.85)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "687f7944-cce5-412a-a025-23e32f32a34c")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "0bbe5737-8507-43c1-abfc-e883dcd46013")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at 1.25 0.95 90)
+			(size 0.7 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "unconnected-(Q1008-Pad1)")
+			(pintype "passive")
+			(solder_mask_margin 0.05)
+			(solder_paste_margin -0.05)
+			(uuid "6afedb5d-2f01-4fc7-a976-1a6a580805c5")
+		)
+		(pad "2" smd rect
+			(at 1.25 -0.95 90)
+			(size 0.7 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "unconnected-(Q1008-Pad2)")
+			(pintype "passive")
+			(solder_mask_margin 0.05)
+			(solder_paste_margin -0.05)
+			(uuid "5c0eacd5-4b88-4cec-b82f-8732482662c7")
+		)
+		(pad "3" smd rect
+			(at -1.25 0 90)
+			(size 0.7 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "unconnected-(Q1008-Pad3)")
+			(pintype "passive")
+			(solder_mask_margin 0.05)
+			(solder_paste_margin -0.05)
+			(uuid "6c55b785-485e-4d36-ace5-07ac963ee45e")
+		)
+		(embedded_fonts no)
+		(model "../3d_models/sot23.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -180)
+			)
+		)
+	)
+	(footprint "lily_footprints:sot1220_dnf2020md-6_type_e"
+		(layer "F.Cu")
+		(uuid "a38db383-8c84-4b71-8905-2928178e43db")
+		(at 135 89)
+		(property "Reference" "Q1010"
+			(at 0 3 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "e6d96a86-c271-4308-8f69-edf0ce36989b")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.16)
+				)
+			)
+		)
+		(property "Value" "DMP3028LFDE"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "afa76c0f-9013-48be-96a1-0c4a96bf8f8c")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+					(bold yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/diodes_incorporated/DMP3028LFDE.pdf"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2408d3fc-9289-410e-93bd-63362e87493f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0070d591-e9f8-4143-a9f8-6606f6012e08")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c13b7d2d-a32a-4af3-8cfe-ed1163c0f7f6")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Status" "Active"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb390645-b6cf-41a8-b93c-c6d45350dd0b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "42c4bd4e-543c-44c5-a1e3-3fdf6fddb148")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_ID" "DMP3028LFDE-13"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b1b2d1e-8f78-453e-8ab9-b808687639bb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Lily_ID" "1918-10009"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "24a7af69-0218-4dce-b09c-925c01fe0cfc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_ID" "C150441"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37fbd912-f189-4a1f-943f-8df994ffe736")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/bdd57d28-bc1e-4ab8-b8c3-383d5782f1d7")
+		(sheetname "/")
+		(sheetfile "transistors.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2" "5" "4" "6" "8" "7")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start 0.375 -0.7)
+			(end 0.97 0.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.Mask")
+			(uuid "e505f423-33b1-4be8-9e30-611e2e9c9572")
+		)
+		(fp_circle
+			(center -1.2 1.4)
+			(end -1.1 1.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "2203f605-adee-43fc-adf3-3b1c001a156f")
+		)
+		(fp_rect
+			(start 1.2 1.4)
+			(end -1.2 -1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "26b40cd0-19d3-46a6-b52c-65df52bd695c")
+		)
+		(fp_rect
+			(start -1 -1)
+			(end 1 1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "ab8347fa-2b9b-4abd-a02d-a9496bace89d")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "b112fc30-6751-49b8-bade-7a2eac6df6d5")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+					(bold yes)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.65 0.935 90)
+			(size 0.45 0.43)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "unconnected-(Q1010-Pad1)")
+			(pintype "passive")
+			(solder_mask_margin 0.15)
+			(solder_paste_margin -0.05)
+			(uuid "cd06cc24-30e4-469c-b969-73d87035399e")
+		)
+		(pad "2" smd rect
+			(at 0 0.935 90)
+			(size 0.45 0.43)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "unconnected-(Q1010-Pad2)")
+			(pintype "passive")
+			(solder_mask_margin 0.15)
+			(solder_paste_margin -0.05)
+			(uuid "d2919ad0-7078-4651-b92f-941ce856a853")
+		)
+		(pad "3" smd rect
+			(at 0.65 0.935 90)
+			(size 0.45 0.43)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "unconnected-(Q1010-Pad3)")
+			(pintype "passive")
+			(solder_mask_margin 0.15)
+			(solder_paste_margin -0.05)
+			(uuid "0375cfa9-6c51-45b8-b240-c9d718252877")
+		)
+		(pad "4" smd rect
+			(at 0.65 -0.935 90)
+			(size 0.45 0.43)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "unconnected-(Q1010-Pad4)")
+			(pintype "passive")
+			(solder_mask_margin 0.15)
+			(solder_paste_margin -0.05)
+			(uuid "3dbf2259-35f5-4af3-8ec7-5e87559e7ee1")
+		)
+		(pad "5" smd rect
+			(at 0 -0.935 90)
+			(size 0.45 0.43)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "unconnected-(Q1010-Pad5)")
+			(pintype "passive")
+			(solder_mask_margin 0.15)
+			(solder_paste_margin -0.05)
+			(uuid "c593e308-db93-48c2-b832-306da4e08f95")
+		)
+		(pad "6" smd rect
+			(at -0.65 -0.935 90)
+			(size 0.45 0.43)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "unconnected-(Q1010-Pad6)")
+			(pintype "passive")
+			(solder_mask_margin 0.15)
+			(solder_paste_margin -0.05)
+			(uuid "a1edde81-d985-4d8c-b9d6-a64086dfe1a4")
+		)
+		(pad "7" smd rect
+			(at -0.285 0 90)
+			(size 1.1 1.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "unconnected-(Q1010-Pad7)")
+			(pintype "passive")
+			(solder_mask_margin 0.1)
+			(solder_paste_margin -0.1)
+			(uuid "877ea94d-7b5a-4b45-b9d1-e649d42810ef")
+		)
+		(pad "8" smd rect
+			(at 0.775 0 90)
+			(size 0.66 0.35)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "unconnected-(Q1010-Pad8)")
+			(pintype "passive")
+			(solder_mask_margin 0.1)
+			(solder_paste_margin -0.05)
+			(uuid "50fb5528-6db1-4b20-8a6f-39f2bc2e3861")
+		)
+		(embedded_fonts no)
+		(model "../3d_models/sot1220.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "lily_footprints:to126"
+		(layer "F.Cu")
+		(uuid "ada71716-a3c5-4192-a721-0ad712c7ebfc")
+		(at 126.71 81)
+		(property "Reference" "Q1003"
+			(at 2.29 3 0)
+			(layer "F.SilkS")
+			(uuid "7fabd13d-52a4-4b15-ae51-d24890d6fd9b")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.16)
+				)
+			)
+		)
+		(property "Value" "BD139"
+			(at 2.54 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3a4ce0e0-8727-45b4-bfd0-23a0f95abb31")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/stmicroelectronics/BD139_140.pdf"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f7dcf734-1874-452c-8d1c-3a52b89a5463")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c8407b97-0cfc-4bbe-ae59-018c690b24f7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5aeaaa1d-8c09-49fa-9bb9-cf71baf7f7c6")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Status" "Active"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3cc27712-e007-48f7-8079-9cc3f80825bd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b9d790c9-c6fc-4f26-a45f-20b695003786")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_ID" "BD139"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "49d8c033-8c8d-442d-8494-860532b59a4d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Lily_ID" "1918-10002"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "97c139ff-da45-47eb-b8d2-19007c1d3d53")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_ID" "NO_ID"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1e3c137-11d5-42ab-87ee-2e2510bfe0da")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/3e4e229c-478b-41e0-8325-2d6d61012f7c")
+		(sheetname "/")
+		(sheetfile "transistors.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
+		(attr through_hole exclude_from_pos_files)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -1.91 -2.2)
+			(end 6.49 1.45)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "fbc60a06-16ef-426e-a00e-56b01bf034f4")
+		)
+		(fp_rect
+			(start -1.71 -2)
+			(end 6.29 1.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "460a8217-e68f-4f4f-8fbf-8baab0da1187")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 2.3 0 0)
+			(layer "F.Fab")
+			(uuid "bd017f50-77e4-428c-866f-1f64680240a2")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+					(bold yes)
+				)
+			)
+		)
+		(pad "1" thru_hole rect
+			(at 4.58 0)
+			(size 2 2)
+			(drill 1.4)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(Q1003-Pad1)")
+			(pintype "passive")
+			(solder_mask_margin 0.1)
+			(uuid "ab47c575-5f6d-4c3f-be2b-5173b50808ea")
+		)
+		(pad "2" thru_hole circle
+			(at 0 0)
+			(size 2 2)
+			(drill 1.4)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(Q1003-Pad2)")
+			(pintype "passive")
+			(solder_mask_margin 0.1)
+			(uuid "58dbc81d-1582-49c3-a965-776226affbe1")
+		)
+		(pad "3" thru_hole circle
+			(at 2.29 0)
+			(size 2 2)
+			(drill 1.4)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(Q1003-Pad3)")
+			(pintype "passive")
+			(solder_mask_margin 0.1)
+			(uuid "70378713-19f8-416c-9bbd-49081a3b072b")
+		)
+		(embedded_fonts no)
+		(model "../3d_models/to126.step"
+			(offset
+				(xyz 0 0 1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -0)
+			)
+		)
+	)
+	(footprint "lily_footprints:to264"
+		(layer "F.Cu")
+		(uuid "ba260e4a-4c22-4a74-9301-b809c5d4d2a8")
+		(at 176 76)
+		(property "Reference" "Q1006"
+			(at 5.45 3 0)
+			(layer "F.SilkS")
+			(uuid "f2dc1ff3-9b97-4d5f-b9b6-160e8909edc9")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.16)
+				)
+			)
+		)
+		(property "Value" "MJL1302A"
+			(at 2.54 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6063ab1-622f-43b7-9585-5f3566c7c40e")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/onsemi/MJL3281A_MJL1302A.pdf"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c60ae0a7-421e-4529-be2e-8fd451190989")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "003f3b6a-3596-4e90-892a-e4dff027bc60")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "382b784c-6efc-45b8-85ac-8e400242e993")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Status" "Active"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "49f7bd88-a869-47e2-9ed1-a96279b67fab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Onsemi"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7ad55f31-99dd-4aa7-a0ef-10af82f914ec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_ID" "MJL1302A"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f85e05aa-d951-474a-b3a0-332e4bec1556")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Lily_ID" "1918-10007"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "efcf6dc0-3694-4aca-bafd-d41fecf94c94")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_ID" "NO_ID"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "845072ec-24ea-44c3-8ebb-b67283985538")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/b04e93bd-57d1-4736-8b45-f67206a18a2b")
+		(sheetname "/")
+		(sheetfile "transistors.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
+		(attr through_hole exclude_from_pos_files)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -4.85 -3.675)
+			(end 15.75 1.725)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "631459ce-77a2-4611-9443-1579da8b1e91")
+		)
+		(fp_rect
+			(start -4.65 -3.475)
+			(end 15.55 1.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "dc1a239d-f84c-4a00-9063-c38535deae92")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 5.4 -2.5 0)
+			(layer "F.Fab")
+			(uuid "abf2ef53-9026-4025-a960-ec193f931a34")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+					(bold yes)
+				)
+			)
+		)
+		(pad "1" thru_hole rect
+			(at 0 0)
+			(size 5 3)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(Q1006-Pad1)")
+			(pintype "passive")
+			(solder_mask_margin 0.1)
+			(uuid "7273d10e-5182-4e26-a434-ea5022dd41d9")
+		)
+		(pad "2" thru_hole oval
+			(at 10.9 0)
+			(size 5 3)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(Q1006-Pad2)")
+			(pintype "passive")
+			(solder_mask_margin 0.1)
+			(uuid "1163ffc7-d2ae-4a48-a629-69e6d98acd23")
+		)
+		(pad "3" thru_hole oval
+			(at 5.45 0)
+			(size 5 3)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(Q1006-Pad3)")
+			(pintype "passive")
+			(solder_mask_margin 0.1)
+			(uuid "1582e92d-eb43-428b-8c80-a17ce904bb0f")
+		)
+		(embedded_fonts no)
+		(model "../3d_models/to264.step"
+			(offset
+				(xyz 0 0 1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -0)
+			)
+		)
+	)
+	(footprint "lily_footprints:mec_heatsink_sk104_12.7x34.9x38.1mm"
+		(layer "F.Cu")
+		(uuid "c572f2f5-556a-4d72-88fe-10bdce4a2156")
+		(at 129 78)
+		(property "Reference" "M1001"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "39207286-2f89-4e5f-b89f-5722adbe551f")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.16)
+				)
+			)
+		)
+		(property "Value" "mec_heatsink_sk104_12.7x34.9x38.1mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96c8e517-18fe-4ada-8770-a66aad592f72")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/fisher/heatsink_SK_104_38,1_STC.pdf"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6251d4a7-fd37-4ef4-b636-b83ed0717924")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "386d1c98-e34c-400d-8030-abca78c48330")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "242d664d-373a-448a-a05d-98a26cdb8e58")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Status" "Active"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f2baa598-0b66-4e4d-a6ed-6129582c069f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Fisher"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "614340f1-c5e0-4609-89df-87c5c63cf200")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_ID" "SK 104 38,1 STS"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e95efd6c-1a44-4718-a648-b82db6f0df5d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Lily_ID" "1718-10001"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b9caa2d0-1d15-41cd-896e-f72c5271206f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_ID" "NO_ID"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ec67529e-97cc-4d81-9ac8-9cd2e6bcd1d5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/0baa4047-49cd-4ea3-9801-1c198ad800fc")
+		(sheetname "/")
+		(sheetfile "transistors.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
+		(attr through_hole exclude_from_pos_files)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_poly
+			(pts
+				(xy -7.4 -6.9) (xy -7.4 -0.75) (xy 7.4 -0.75) (xy 7.4 -6.9) (xy 18 -6.9) (xy 18 6.9) (xy 7.4 6.9)
+				(xy 7.4 0.75) (xy -7.4 0.75) (xy -7.4 6.9) (xy -18 6.9) (xy -18 -6.9)
+			)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "cfc08a65-01f4-4dec-a997-22b1f2e62c71")
+		)
+		(fp_poly
+			(pts
+				(xy -7.95 -0.75) (xy 7.95 -0.75) (xy 7.95 -6.35) (xy 17.45 -6.35) (xy 17.45 6.35) (xy 7.95 6.35)
+				(xy 7.95 0.75) (xy -7.95 0.75) (xy -7.95 6.35) (xy -17.45 6.35) (xy -17.45 -6.35) (xy -7.95 -6.35)
+			)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "bf0b0ba6-e6d5-41ae-8001-6a9050efe34f")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "e2c45c25-a4a0-49a9-a8c3-921fd67795f6")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(pad "1" thru_hole circle
+			(at -12.7 0)
+			(size 5 5)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(M1001-Pad1)")
+			(pintype "no_connect")
+			(solder_mask_margin 0.05)
+			(solder_paste_margin -0.05)
+			(uuid "64b9fa94-f1f7-4e91-a1ee-36f6138abc6c")
+		)
+		(pad "1" thru_hole circle
+			(at 12.7 0)
+			(size 5 5)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(M1001-Pad1)_1")
+			(pintype "no_connect")
+			(solder_mask_margin 0.05)
+			(solder_paste_margin -0.05)
+			(uuid "a8176871-21ec-42f0-9359-f27cbe779414")
+		)
+		(embedded_fonts no)
+		(model "../3d_models/mec_heatsink_sk104_12.7x34.9x38.1mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "lily_footprints:to126"
+		(layer "F.Cu")
+		(uuid "e122b6ee-d629-4c85-95ad-8a4f0a32494b")
+		(at 157.42 85)
+		(property "Reference" "Q1004"
+			(at 2.3 3 0)
+			(layer "F.SilkS")
+			(uuid "d72d22a6-7035-4827-b9ae-0473c024972e")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.16)
+				)
+			)
+		)
+		(property "Value" "BD140"
+			(at 2.54 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a6744137-2bbe-4fe2-92fe-6d020709593c")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/stmicroelectronics/BD139_140.pdf"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4451fc67-1798-4e12-9815-e49e783d0c09")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7244725-6c3c-40cb-8232-ea1bc03b37e6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "50c85779-a39f-4d77-9f31-f0864525d8d1")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Status" "Active"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "653943d6-99da-4502-a241-61d48c08bcca")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "df59d6e8-d6a5-4c8a-b983-79a129afdbb8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_ID" "BD140"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f692814-59a7-4fa6-9dbf-956d2b39601e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Lily_ID" "1918-10006"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9b602b1c-129b-4f73-9095-2a19d42455a2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_ID" "NO_ID"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "76a04d24-d0df-485b-b544-e624c0669080")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/e37ab667-3c61-47f7-b581-e10d796c3981")
+		(sheetname "/")
+		(sheetfile "transistors.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
+		(attr through_hole exclude_from_pos_files)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -1.91 -2.2)
+			(end 6.49 1.45)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "3db802fd-b24e-45eb-805c-bf0c42668de3")
+		)
+		(fp_rect
+			(start -1.71 -2)
+			(end 6.29 1.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "76a7426c-1760-41ef-9086-e541f2d5b915")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 2.3 0 0)
+			(layer "F.Fab")
+			(uuid "1ae9480c-599a-4abd-962e-204ea7274c7d")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+					(bold yes)
+				)
+			)
+		)
+		(pad "1" thru_hole rect
+			(at 4.58 0)
+			(size 2 2)
+			(drill 1.4)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(Q1004-Pad1)")
+			(pintype "passive")
+			(solder_mask_margin 0.1)
+			(uuid "06a0e47e-9d01-4503-8843-ca986ccde32f")
+		)
+		(pad "2" thru_hole circle
+			(at 0 0)
+			(size 2 2)
+			(drill 1.4)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(Q1004-Pad2)")
+			(pintype "passive")
+			(solder_mask_margin 0.1)
+			(uuid "5182fde5-b3ff-4fae-b704-f9a56b43f0a2")
+		)
+		(pad "3" thru_hole circle
+			(at 2.29 0)
+			(size 2 2)
+			(drill 1.4)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(Q1004-Pad3)")
+			(pintype "passive")
+			(solder_mask_margin 0.1)
+			(uuid "43db25e3-5a7d-48e9-a0fd-df990e6cdeb4")
+		)
+		(embedded_fonts no)
+		(model "../3d_models/to126.step"
+			(offset
+				(xyz 0 0 1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -0)
+			)
+		)
+	)
+	(footprint "lily_footprints:sot23"
+		(layer "F.Cu")
+		(uuid "e9d67dbf-7a6c-484b-9097-12244aad0802")
+		(at 119 89)
+		(property "Reference" "Q1002"
+			(at 0 3 0)
+			(layer "F.SilkS")
+			(uuid "4bd65c71-3a82-416f-bd99-5c830dd3c17f")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.16)
+				)
+			)
+		)
+		(property "Value" "BC860B"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "da62185d-4679-4e1c-b498-5d94b600da0f")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/nexperia/BC860B.pdf"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e97dd0d1-1cb8-44a4-a869-5d996688aba8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4bc3fe17-b0c9-47da-8209-d0845040a181")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2a7daf0c-edf1-4d0c-aca5-0ed72fd22d93")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Pin_1_mark" "•"
+			(at 2 1.5 0)
+			(layer "F.SilkS")
+			(uuid "a64410c5-70b5-42ed-bf5b-747a29428614")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.16)
+				)
+			)
+		)
+		(property "Status" "Active"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "15e77eea-a813-462c-9eb5-096bebe93850")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "95b22680-5175-4de0-b5a2-16ae3bf9a38f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_ID" "BC860B"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "309de37b-3bea-448a-806c-1f10b1b53eef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Lily_ID" "1918-10005"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "edf3246d-32d8-4624-b7b8-efd4e8136c53")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_ID" "NO_ID"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f6d3b51-b244-47dc-a0db-40c11b0db89c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/c923eee9-fa4c-4221-876c-e689af10b950")
+		(sheetname "/")
+		(sheetfile "transistors.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -1.95 -1.7)
+			(end 1.95 1.7)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "0b898fad-b995-44d5-b2a0-98b8bd321477")
+		)
+		(fp_line
+			(start -1.4 -0.2)
+			(end -0.8 -0.2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b053224d-57a4-4563-83b0-60f360646b09")
+		)
+		(fp_line
+			(start -1.4 0.2)
+			(end -1.4 -0.2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "cd292890-075f-447f-8c4e-70232d78d813")
+		)
+		(fp_line
+			(start -0.8 -1.5)
+			(end -0.8 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "60a9c8bb-eb8b-42e2-8a1f-bba1e42e6743")
+		)
+		(fp_line
+			(start -0.8 0.2)
+			(end -1.4 0.2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "94e63194-aac1-47f0-90ad-384f4fbf1da4")
+		)
+		(fp_line
+			(start -0.8 1.5)
+			(end 0.8 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "672df27c-7ff4-484d-88d5-8b820411cc3b")
+		)
+		(fp_line
+			(start 0.8 -1.5)
+			(end -0.8 -1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "659aaa04-fde6-4174-952b-1768a95d2752")
+		)
+		(fp_line
+			(start 0.8 -0.75)
+			(end 1.4 -0.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "96469e6a-a6d6-4edd-ba09-fc259fe8a6da")
+		)
+		(fp_line
+			(start 0.8 1.15)
+			(end 1.4 1.15)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "bdeac3db-80d2-46ce-9d45-824fa4479fa8")
+		)
+		(fp_line
+			(start 0.8 1.5)
+			(end 0.8 -1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "27aea64f-c121-4a7b-85a7-b3742ce87a9a")
+		)
+		(fp_line
+			(start 1.4 -1.15)
+			(end 0.8 -1.15)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "0314b411-3cbe-4f3a-b711-c3019afae862")
+		)
+		(fp_line
+			(start 1.4 -0.75)
+			(end 1.4 -1.15)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a0f2cf25-519d-45ae-b073-c9a357507ba5")
+		)
+		(fp_line
+			(start 1.4 0.75)
+			(end 0.8 0.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "93c9bd5d-66b6-45bb-923e-84366fd8d60e")
+		)
+		(fp_line
+			(start 1.4 1.15)
+			(end 1.4 0.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c43d998f-63e9-4d71-88ef-d9d6747ed932")
+		)
+		(fp_circle
+			(center 0.35 0.95)
+			(end 0.35 0.85)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "a0d74761-82b7-4048-b651-872dde2dfa54")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "827a08c8-5d6a-4483-925b-d90deccdeef7")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at 1.25 0.95 90)
+			(size 0.7 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "unconnected-(Q1002-Pad1)")
+			(pintype "passive")
+			(solder_mask_margin 0.05)
+			(solder_paste_margin -0.05)
+			(uuid "46ad7d4a-db0c-49db-a8e6-912bcb2e104f")
+		)
+		(pad "2" smd rect
+			(at 1.25 -0.95 90)
+			(size 0.7 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "unconnected-(Q1002-Pad2)")
+			(pintype "passive")
+			(solder_mask_margin 0.05)
+			(solder_paste_margin -0.05)
+			(uuid "c5ed168c-d628-45b8-8369-ad3db6b4bdd6")
+		)
+		(pad "3" smd rect
+			(at -1.25 0 90)
+			(size 0.7 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "unconnected-(Q1002-Pad3)")
+			(pintype "passive")
+			(solder_mask_margin 0.05)
+			(solder_paste_margin -0.05)
+			(uuid "9c348375-b2ea-4485-9a4e-13f5e0b0a19c")
+		)
+		(embedded_fonts no)
+		(model "../3d_models/sot23.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -180)
+			)
+		)
+	)
+	(gr_rect
+		(start 110 70)
+		(end 194 95)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "378d4ccf-c3c3-4b12-b957-5ae87f43d732")
+	)
+	(embedded_fonts no)
+	(embedded_files
+		(file
+			(name "lilytronics_page_layout_pcb.kicad_wks")
+			(type worksheet)
+			(data |KLUv/WCmC0UWAKYeYCDwWDfQMcnOQmlDrICnC4xApS08iSIr5z6kdorDMhwtKlcAUgBXAA/6FYn/
+				4mYk/sdTr2y21XM/keY7HhpoX5I/z6kmtzU00KvZU3X8k38BAAgIRqT3UV6cpbEqxzXhyOIr/nfd
+				usfAdTc25WQr1vF6qQAICMaQScP5wBoqBP7WQUZ16o8kEJ3cmAI1KUtsMzebKRsrAN6KnWY6eRRH
+				f/JL11Zb/Cf/zVOJ0cmSQroWeXxEnS5o6+T/fOSXY/26vSL4oeS/34/Wg17p2mIXfTbXzDKPrdfd
+				Vo/1GPTQ6+6JhfYawWrF+6iwhgmxY2vWk2OOk90XiReJTBgZIqKQeJCHg+ONW3mQy+OiImTbu384
+				1jQtVS2btnHcGO38v8aUzTSjN7s3Q90BgSGTTB6WR8arNNaVvEK3OSfGcTbbuygaGg9jsTym7Gxw
+				WA1oxaMoKLJl8+SaH3SQeLcpp4fVwSEUGWeyue76RkSyvGBQNq3ppWmHQzeO/j/0mhtj9ALhAoCc
+				oMFYppyRoSApSDKMAcBExMSqA8iITphTKx95BVksE5w5OY4nC32sAowgAGC9kgMDsJfkaCtFcw0f
+				C3i3lHhkAMLygMMmCzJJHZGGiBQ7/FGIiTHLsZ9P36KMEkHoFZmhSGAwnWR4L79LH0asOUEii240
+				2jM40wfmoUzA0gI4tOcih6y5lG7cyAcAODcTDhk5NuefkXDeq20DxJqZBK2LeCGgROPyLoDMzCTw
+				63yfRwT3yilZwnXvAZk7Hy4RWIZiNvxreExSfQd0CupVoxhs2ws/CnmkQqcNhUNJkd7TnaIU0SkM
+				Xl5GgnYJdIF7atm7MzjLwdFPzRmslcM07sb/fD/GC8uhJcQREKAZpvQ2OOAyEOUQGITH0kEsHGQU
+				xJ1IYGzpTXLL5vKaEUTM58a8nlqtWp5OzKV/MF7iPnLWA2oMRBU=|
+			)
+			(checksum "2798151C2286A2E2C074947F2B0CEEAC")
+		)
+	)
+)
