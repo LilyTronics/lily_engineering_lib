@@ -1,3 +1,24 @@
 # Toolbox executable and libraries
 /toolbox/lib/
 /toolbox/LilyToolbox.exe
+
+# Python byte code
+**/*.pyc
+
+# KiCad temp files
+**/fp-info-cache
+**/*.kicad_prl
+**/*.bak
+**/~*.lck
+
+# FreeCAD temp files
+**/*.FCBak
+
+# Temporary files
+/temp/
+
+# Manufacturing output
+**/PCA_*/**
+
+# ERP connection settings
+/erp_connect.json
