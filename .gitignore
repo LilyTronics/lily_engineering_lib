@@ -3,6 +3,7 @@
 /toolbox/LilyToolbox.exe
 
 # Python byte code
+/.venv/
 **/*.pyc
 
 # KiCad temp files
