@@ -54,7 +54,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/microchip/MCP6021_2_3_4.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/microchip/MCP6021_2_3_4.pdf"
 				(at 7.62 -27.94 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -381,7 +381,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/texas_instruments/TLV271_272_274.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/texas_instruments/TLV271_272_274.pdf"
 				(at 7.62 -27.94 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -711,7 +711,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/texas_instruments/TLV271_272_274.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/texas_instruments/TLV271_272_274.pdf"
 			(at 160.02 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -876,7 +876,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/texas_instruments/TLV271_272_274.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/texas_instruments/TLV271_272_274.pdf"
 			(at 134.62 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -1041,7 +1041,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/texas_instruments/TLV271_272_274.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/texas_instruments/TLV271_272_274.pdf"
 			(at 109.22 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -1206,7 +1206,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/microchip/MCP6021_2_3_4.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/microchip/MCP6021_2_3_4.pdf"
 			(at 33.02 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -1371,7 +1371,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/microchip/MCP6021_2_3_4.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/microchip/MCP6021_2_3_4.pdf"
 			(at 58.42 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -1536,7 +1536,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/microchip/MCP6021_2_3_4.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/microchip/MCP6021_2_3_4.pdf"
 			(at 83.82 50.8 0)
 			(hide yes)
 			(show_name no)

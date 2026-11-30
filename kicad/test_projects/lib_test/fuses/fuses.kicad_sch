@@ -58,7 +58,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/littelfuse/ptc_0805L_series.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/littelfuse/ptc_0805L_series.pdf"
 				(at 3.81 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -277,7 +277,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/littelfuse/ptc_0805L_series.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/littelfuse/ptc_0805L_series.pdf"
 				(at 3.81 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -495,7 +495,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/littelfuse/ptc_0805L_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/littelfuse/ptc_0805L_series.pdf"
 			(at 54.61 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -642,7 +642,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/littelfuse/ptc_0805L_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/littelfuse/ptc_0805L_series.pdf"
 			(at 29.21 45.72 0)
 			(hide yes)
 			(show_name no)

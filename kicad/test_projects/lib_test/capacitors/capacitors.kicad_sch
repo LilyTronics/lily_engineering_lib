@@ -58,7 +58,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -258,7 +258,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -458,7 +458,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -658,7 +658,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -858,7 +858,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/samsung/CL21A106KAYNNN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/samsung/CL21A106KAYNNN.pdf"
 				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1058,7 +1058,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1258,7 +1258,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1458,7 +1458,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1658,7 +1658,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1858,7 +1858,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2058,7 +2058,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2258,7 +2258,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2458,7 +2458,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2658,7 +2658,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2858,7 +2858,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3058,7 +3058,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3258,7 +3258,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3458,7 +3458,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3658,7 +3658,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3858,7 +3858,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4058,7 +4058,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4258,7 +4258,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4458,7 +4458,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4658,7 +4658,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4858,7 +4858,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5058,7 +5058,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/samsung/CL21B105KBFNNN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/samsung/CL21B105KBFNNN.pdf"
 				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5258,7 +5258,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5458,7 +5458,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5658,7 +5658,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5858,7 +5858,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6058,7 +6058,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/samsung/CL21A226KOQNNN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/samsung/CL21A226KOQNNN.pdf"
 				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6258,7 +6258,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6458,7 +6458,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6658,7 +6658,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6858,7 +6858,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7058,7 +7058,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7258,7 +7258,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7458,7 +7458,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7658,7 +7658,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7858,7 +7858,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8058,7 +8058,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8258,7 +8258,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8458,7 +8458,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8658,7 +8658,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8858,7 +8858,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -9058,7 +9058,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -9258,7 +9258,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -9458,7 +9458,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -9658,7 +9658,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -9858,7 +9858,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10058,7 +10058,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10258,7 +10258,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
 				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10458,7 +10458,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10658,7 +10658,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10858,7 +10858,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11058,7 +11058,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC1210KKX5R7BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC1210KKX5R7BB.pdf"
 				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11258,7 +11258,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11458,7 +11458,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11658,7 +11658,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/samsung/CL21A475KAQNNN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/samsung/CL21A475KAQNNN.pdf"
 				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11858,7 +11858,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -12058,7 +12058,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -12258,7 +12258,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -12458,7 +12458,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -12658,7 +12658,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -12858,7 +12858,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -13058,7 +13058,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -13258,7 +13258,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -13458,7 +13458,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -13658,7 +13658,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -13858,7 +13858,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -14058,7 +14058,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -14258,7 +14258,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -14458,7 +14458,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -14658,7 +14658,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -14858,7 +14858,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -15058,7 +15058,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -15258,7 +15258,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -15458,7 +15458,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/tdk/B41252.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/tdk/B41252.pdf"
 				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -15664,7 +15664,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/ESK478M025AM2AA.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/ESK478M025AM2AA.pdf"
 				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -15870,7 +15870,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/knowles/JZ_series.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/knowles/JZ_series.pdf"
 				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -16192,7 +16192,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 83.82 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -16339,7 +16339,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 20.32 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -16486,7 +16486,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 83.82 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -16633,7 +16633,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
 			(at 121.92 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -16780,7 +16780,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/samsung/CL21B105KBFNNN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/samsung/CL21B105KBFNNN.pdf"
 			(at 190.5 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -16927,7 +16927,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 147.32 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -17074,7 +17074,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 160.02 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -17221,7 +17221,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 58.42 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -17368,7 +17368,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 109.22 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -17515,7 +17515,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 109.22 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -17662,7 +17662,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 109.22 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -17809,7 +17809,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 20.32 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -17956,7 +17956,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 33.02 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -18103,7 +18103,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 33.02 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -18250,7 +18250,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 71.12 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -18397,7 +18397,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
 			(at 71.12 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -18544,7 +18544,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 160.02 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -18691,7 +18691,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/ESK478M025AM2AA.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/ESK478M025AM2AA.pdf"
 			(at 86.36 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -18838,7 +18838,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 20.32 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -18985,7 +18985,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 109.22 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -19132,7 +19132,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
 			(at 160.02 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -19279,7 +19279,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 20.32 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -19426,7 +19426,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 58.42 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -19573,7 +19573,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 147.32 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -19720,7 +19720,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 71.12 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -19867,7 +19867,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 121.92 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -20014,7 +20014,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
 			(at 83.82 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -20161,7 +20161,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 134.62 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -20308,7 +20308,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/samsung/CL21A475KAQNNN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/samsung/CL21A475KAQNNN.pdf"
 			(at 203.2 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -20455,7 +20455,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 83.82 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -20602,7 +20602,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
 			(at 96.52 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -20749,7 +20749,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 45.72 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -20896,7 +20896,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 33.02 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -21043,7 +21043,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 20.32 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -21190,7 +21190,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 83.82 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -21337,7 +21337,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 134.62 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -21484,7 +21484,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 45.72 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -21631,7 +21631,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 58.42 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -21778,7 +21778,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 71.12 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -21925,7 +21925,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 45.72 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -22072,7 +22072,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 147.32 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -22219,7 +22219,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 121.92 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -22366,7 +22366,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 96.52 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -22513,7 +22513,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC1210KKX5R7BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC1210KKX5R7BB.pdf"
 			(at 20.32 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -22660,7 +22660,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 83.82 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -22807,7 +22807,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 96.52 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -22954,7 +22954,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 96.52 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -23101,7 +23101,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 134.62 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -23248,7 +23248,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 147.32 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -23395,7 +23395,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 45.72 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -23542,7 +23542,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 33.02 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -23689,7 +23689,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 160.02 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -23836,7 +23836,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 160.02 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -23983,7 +23983,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 96.52 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -24130,7 +24130,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/knowles/JZ_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/knowles/JZ_series.pdf"
 			(at 45.72 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -24277,7 +24277,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 134.62 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -24424,7 +24424,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 71.12 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -24571,7 +24571,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 96.52 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -24718,7 +24718,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 109.22 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -24865,7 +24865,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 33.02 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -25012,7 +25012,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 20.32 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -25159,7 +25159,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 147.32 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -25306,7 +25306,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/tdk/B41252.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/tdk/B41252.pdf"
 			(at 71.12 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -25453,7 +25453,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
 			(at 147.32 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -25600,7 +25600,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/samsung/CL21A226KOQNNN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/samsung/CL21A226KOQNNN.pdf"
 			(at 203.2 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -25747,7 +25747,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 121.92 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -25894,7 +25894,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 121.92 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -26041,7 +26041,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 71.12 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -26188,7 +26188,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 33.02 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -26335,7 +26335,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
 			(at 109.22 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -26482,7 +26482,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 45.72 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -26629,7 +26629,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 58.42 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -26776,7 +26776,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 121.92 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -26923,7 +26923,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 58.42 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -27070,7 +27070,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KKX7R9BB.pdf"
 			(at 134.62 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -27217,7 +27217,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 58.42 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -27364,7 +27364,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 160.02 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -27511,7 +27511,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/samsung/CL21A106KAYNNN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/samsung/CL21A106KAYNNN.pdf"
 			(at 190.5 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -27658,7 +27658,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 45.72 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -27805,7 +27805,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805CRNPO9BN.pdf"
 			(at 134.62 24.13 0)
 			(hide yes)
 			(show_name no)

@@ -169,7 +169,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -369,7 +369,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -566,7 +566,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/PH_series.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/PH_series.pdf"
 				(at -5.08 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -795,7 +795,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/texas_instruments/TLV271_272_274.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/texas_instruments/TLV271_272_274.pdf"
 				(at 7.62 -27.94 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1126,7 +1126,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/tdk/MPZ2012S601AT000.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/tdk/MPZ2012S601AT000.pdf"
 				(at 3.81 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1338,7 +1338,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/RC0805FR-07.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/RC0805FR-07.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1525,7 +1525,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/RC0805FR-07.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/RC0805FR-07.pdf"
 				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1712,7 +1712,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/RC0805FR-07.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/RC0805FR-07.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2358,7 +2358,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/texas_instruments/TLV271_272_274.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/texas_instruments/TLV271_272_274.pdf"
 			(at 170.18 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -2527,7 +2527,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/RC0805FR-07.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/RC0805FR-07.pdf"
 			(at 95.25 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -2771,7 +2771,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 144.78 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -2922,7 +2922,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 153.67 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -3166,7 +3166,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/texas_instruments/TLV271_272_274.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/texas_instruments/TLV271_272_274.pdf"
 			(at 86.36 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3335,7 +3335,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/tdk/MPZ2012S601AT000.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/tdk/MPZ2012S601AT000.pdf"
 			(at 54.61 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -3486,7 +3486,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/texas_instruments/TLV271_272_274.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/texas_instruments/TLV271_272_274.pdf"
 			(at 119.38 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -3655,7 +3655,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/RC0805FR-07.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/RC0805FR-07.pdf"
 			(at 104.14 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -3899,7 +3899,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/CC0805KRX7R9BB.pdf"
 			(at 63.5 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -4050,7 +4050,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/RC0805FR-07.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/RC0805FR-07.pdf"
 			(at 109.22 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4387,7 +4387,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/RC0805FR-07.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/RC0805FR-07.pdf"
 			(at 124.46 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4538,7 +4538,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/PH_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/PH_series.pdf"
 			(at 73.66 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4689,7 +4689,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/yageo/RC0805FR-07.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/yageo/RC0805FR-07.pdf"
 			(at 101.6 95.25 0)
 			(hide yes)
 			(show_name no)

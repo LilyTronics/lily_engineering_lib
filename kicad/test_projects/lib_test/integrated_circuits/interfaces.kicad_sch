@@ -51,7 +51,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/texas_instruments/TXB0104.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/texas_instruments/TXB0104.pdf"
 				(at 10.16 -55.88 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -411,7 +411,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/texas_instruments/SN75176B.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/texas_instruments/SN75176B.pdf"
 				(at 10.16 -53.34 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -699,7 +699,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/texas_instruments/TUSB4041I.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/texas_instruments/TUSB4041I.pdf"
 				(at 27.94 -116.84 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2014,7 +2014,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/ftdi/FT2232H.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/ftdi/FT2232H.pdf"
 				(at 25.4 -137.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3311,7 +3311,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/ftdi/FT2232H.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/ftdi/FT2232H.pdf"
 				(at 25.4 -137.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4626,7 +4626,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/ftdi/FT231X.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/ftdi/FT231X.pdf"
 				(at 17.78 -73.66 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5136,7 +5136,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/texas_instruments/TUSB4041I.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/texas_instruments/TUSB4041I.pdf"
 			(at 243.84 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -5472,7 +5472,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/texas_instruments/TXB0104.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/texas_instruments/TXB0104.pdf"
 			(at 35.56 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -5647,7 +5647,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/ftdi/FT2232H.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/ftdi/FT2232H.pdf"
 			(at 121.92 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -5978,7 +5978,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/ftdi/FT231X.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/ftdi/FT231X.pdf"
 			(at 43.18 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -6177,7 +6177,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/ftdi/FT2232H.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/ftdi/FT2232H.pdf"
 			(at 182.88 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -6513,7 +6513,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/texas_instruments/SN75176B.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/texas_instruments/SN75176B.pdf"
 			(at 73.66 86.36 0)
 			(hide yes)
 			(show_name no)

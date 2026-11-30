@@ -51,7 +51,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/espressif/ESP32-C3-MINI-1.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/espressif/ESP32-C3-MINI-1.pdf"
 				(at 33.02 -83.82 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1149,7 +1149,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/espressif/ESP32-C6-MINI-1.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/espressif/ESP32-C6-MINI-1.pdf"
 				(at 33.02 -95.25 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2247,7 +2247,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/hoperf/RFM95W.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/hoperf/RFM95W.pdf"
 				(at 15.24 -63.5 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2685,7 +2685,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/hoperf/RFM95W.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/hoperf/RFM95W.pdf"
 			(at 205.74 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -2874,7 +2874,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/espressif/ESP32-C6-MINI-1.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/espressif/ESP32-C6-MINI-1.pdf"
 			(at 142.24 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -3174,7 +3174,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/espressif/ESP32-C3-MINI-1.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/espressif/ESP32-C3-MINI-1.pdf"
 			(at 58.42 114.3 0)
 			(hide yes)
 			(show_name no)

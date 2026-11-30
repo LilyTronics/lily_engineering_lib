@@ -57,7 +57,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/littelfuse/slide_switch_JS_series.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/littelfuse/slide_switch_JS_series.pdf"
 				(at 3.81 -25.4 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -336,7 +336,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/bourns/PEC12R_series.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/bourns/PEC12R_series.pdf"
 				(at 8.89 -35.56 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -716,7 +716,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/alps/SKRP_series.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/alps/SKRP_series.pdf"
 				(at 2.54 -35.56 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1011,7 +1011,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/littelfuse/slide_switch_JS_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/littelfuse/slide_switch_JS_series.pdf"
 			(at 57.15 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -1170,7 +1170,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/littelfuse/slide_switch_JS_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/littelfuse/slide_switch_JS_series.pdf"
 			(at 44.45 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -1329,7 +1329,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/bourns/PEC12R_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/bourns/PEC12R_series.pdf"
 			(at 85.09 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -1491,7 +1491,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/alps/SKRP_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/alps/SKRP_series.pdf"
 			(at 27.94 60.96 0)
 			(hide yes)
 			(show_name no)

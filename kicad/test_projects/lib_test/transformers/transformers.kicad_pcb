@@ -164,7 +164,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/myrra/transformers_5VA_pcb.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/myrra/transformers_5VA_pcb.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")

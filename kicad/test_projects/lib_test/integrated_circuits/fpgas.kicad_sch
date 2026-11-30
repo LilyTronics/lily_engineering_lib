@@ -54,7 +54,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/amd_xilinx/XC7A_series.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/amd_xilinx/XC7A_series.pdf"
 				(at -27.94 12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6154,7 +6154,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/amd_xilinx/XC7A_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/amd_xilinx/XC7A_series.pdf"
 			(at 302.26 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -7267,7 +7267,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/amd_xilinx/XC7A_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/amd_xilinx/XC7A_series.pdf"
 			(at 48.26 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -8380,7 +8380,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/amd_xilinx/XC7A_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/amd_xilinx/XC7A_series.pdf"
 			(at 111.76 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -9493,7 +9493,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/amd_xilinx/XC7A_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/amd_xilinx/XC7A_series.pdf"
 			(at 175.26 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -10606,7 +10606,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/amd_xilinx/XC7A_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/amd_xilinx/XC7A_series.pdf"
 			(at 238.76 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -11719,7 +11719,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/amd_xilinx/XC7A_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/amd_xilinx/XC7A_series.pdf"
 			(at 0 20.32 0)
 			(hide yes)
 			(show_name no)

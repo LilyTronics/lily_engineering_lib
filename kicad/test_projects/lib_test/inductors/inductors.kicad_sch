@@ -58,7 +58,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/tdk/MPZ2012S601AT000.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/tdk/MPZ2012S601AT000.pdf"
 				(at 3.81 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -263,7 +263,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/tdk/ACM90V-701-2PL.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/tdk/ACM90V-701-2PL.pdf"
 				(at 5.08 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -690,7 +690,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/bourns/SRN4018.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/bourns/SRN4018.pdf"
 				(at 5.08 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1009,7 +1009,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/bourns/SRP6030WA.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/bourns/SRP6030WA.pdf"
 				(at 5.08 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1328,7 +1328,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/tdk/MPZ2012S601AT000.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/tdk/MPZ2012S601AT000.pdf"
 			(at 29.21 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -1475,7 +1475,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/bourns/SRN4018.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/bourns/SRN4018.pdf"
 			(at 60.96 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -1622,7 +1622,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/bourns/SRP6030WA.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/bourns/SRP6030WA.pdf"
 			(at 76.2 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -1769,7 +1769,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/tdk/ACM90V-701-2PL.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/tdk/ACM90V-701-2PL.pdf"
 			(at 45.72 48.26 0)
 			(hide yes)
 			(show_name no)

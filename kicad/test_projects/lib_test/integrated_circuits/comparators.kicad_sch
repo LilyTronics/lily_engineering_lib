@@ -54,7 +54,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/onsemi/LM393D.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/onsemi/LM393D.pdf"
 				(at 7.62 -27.94 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -384,7 +384,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/onsemi/LM393D.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/onsemi/LM393D.pdf"
 			(at 58.42 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -549,7 +549,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/onsemi/LM393D.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/onsemi/LM393D.pdf"
 			(at 88.9 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -714,7 +714,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/onsemi/LM393D.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/onsemi/LM393D.pdf"
 			(at 33.02 55.88 0)
 			(hide yes)
 			(show_name no)

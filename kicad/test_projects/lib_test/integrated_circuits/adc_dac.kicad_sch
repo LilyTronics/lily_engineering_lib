@@ -51,7 +51,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/texas_instruments/DAC7311.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/texas_instruments/DAC7311.pdf"
 				(at 12.7 -45.72 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -309,7 +309,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/texas_instruments/DAC7311.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/texas_instruments/DAC7311.pdf"
 			(at 38.1 81.28 0)
 			(hide yes)
 			(show_name no)

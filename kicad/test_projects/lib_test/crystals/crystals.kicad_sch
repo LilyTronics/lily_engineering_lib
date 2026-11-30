@@ -49,7 +49,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/seiko_epson/FA-238.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/seiko_epson/FA-238.pdf"
 				(at 3.81 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -289,7 +289,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/seiko_epson/TSX-3225_X1E0000210119.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/seiko_epson/TSX-3225_X1E0000210119.pdf"
 				(at 3.81 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -531,7 +531,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/seiko_epson/SG3225CAN_X1G0059610010.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/seiko_epson/SG3225CAN_X1G0059610010.pdf"
 				(at 10.16 -40.64 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -753,7 +753,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/seiko_epson/SG3225CAN_X1G0059610010.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/seiko_epson/SG3225CAN_X1G0059610010.pdf"
 			(at 35.56 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -904,7 +904,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/seiko_epson/FA-238.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/seiko_epson/FA-238.pdf"
 			(at 29.21 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -1055,7 +1055,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/seiko_epson/TSX-3225_X1E0000210119.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/seiko_epson/TSX-3225_X1E0000210119.pdf"
 			(at 41.91 48.26 0)
 			(hide yes)
 			(show_name no)

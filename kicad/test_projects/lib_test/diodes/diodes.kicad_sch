@@ -57,7 +57,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/diotec/1N4148W.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/diotec/1N4148W.pdf"
 				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -257,7 +257,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/kingbright/KP-2012QBC-D.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/kingbright/KP-2012QBC-D.pdf"
 				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -505,7 +505,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/kingbright/KP-2012CGCK.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/kingbright/KP-2012CGCK.pdf"
 				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -753,7 +753,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/multicomp/MCL034GD.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/multicomp/MCL034GD.pdf"
 				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1001,7 +1001,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/kingbright/KP-2012SURCK.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/kingbright/KP-2012SURCK.pdf"
 				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1242,7 +1242,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/worldsemi/WS2812B-mini-v3.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/worldsemi/WS2812B-mini-v3.pdf"
 				(at 0 -43.18 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1463,7 +1463,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/kingbright/KP-2012SYCK.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/kingbright/KP-2012SYCK.pdf"
 				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1710,7 +1710,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/diodes_incorporated/1N5819HW.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/diodes_incorporated/1N5819HW.pdf"
 				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1957,7 +1957,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/vishay/SS12_13_14_15_16_SMA.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/vishay/SS12_13_14_15_16_SMA.pdf"
 				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2201,7 +2201,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/onsemi/BAT54SL.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/onsemi/BAT54SL.pdf"
 				(at 2.54 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2550,7 +2550,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/littelfuse/SMAJ_series.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/littelfuse/SMAJ_series.pdf"
 				(at 0 -35.56 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2785,7 +2785,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/littelfuse/SMBJ_series.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/littelfuse/SMBJ_series.pdf"
 				(at 0 -35.56 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3014,7 +3014,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/stmicroelectronics/USBLC6-2.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/stmicroelectronics/USBLC6-2.pdf"
 				(at 10.16 -43.18 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3266,7 +3266,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/littelfuse/SRV05-4.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/littelfuse/SRV05-4.pdf"
 				(at 10.16 -43.18 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3524,7 +3524,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/nexperia/BZX384_series.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/nexperia/BZX384_series.pdf"
 				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3735,7 +3735,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/vishay/SS12_13_14_15_16_SMA.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/vishay/SS12_13_14_15_16_SMA.pdf"
 			(at 55.88 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -3882,7 +3882,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/kingbright/KP-2012QBC-D.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/kingbright/KP-2012QBC-D.pdf"
 			(at 86.36 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -4029,7 +4029,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/nexperia/BZX384_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/nexperia/BZX384_series.pdf"
 			(at 71.12 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4176,7 +4176,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/littelfuse/SMBJ_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/littelfuse/SMBJ_series.pdf"
 			(at 40.64 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -4323,7 +4323,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/kingbright/KP-2012SYCK.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/kingbright/KP-2012SYCK.pdf"
 			(at 71.12 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -4470,7 +4470,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/diodes_incorporated/1N5819HW.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/diodes_incorporated/1N5819HW.pdf"
 			(at 40.64 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4617,7 +4617,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/kingbright/KP-2012CGCK.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/kingbright/KP-2012CGCK.pdf"
 			(at 40.64 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -4764,7 +4764,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/worldsemi/WS2812B-mini-v3.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/worldsemi/WS2812B-mini-v3.pdf"
 			(at 109.22 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4917,7 +4917,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/diotec/1N4148W.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/diotec/1N4148W.pdf"
 			(at 25.4 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5064,7 +5064,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/littelfuse/SMAJ_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/littelfuse/SMAJ_series.pdf"
 			(at 25.4 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -5211,7 +5211,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/kingbright/KP-2012SURCK.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/kingbright/KP-2012SURCK.pdf"
 			(at 55.88 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5358,7 +5358,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/multicomp/MCL034GD.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/multicomp/MCL034GD.pdf"
 			(at 25.4 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5505,7 +5505,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/stmicroelectronics/USBLC6-2.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/stmicroelectronics/USBLC6-2.pdf"
 			(at 35.56 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -5664,7 +5664,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/onsemi/BAT54SL.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/onsemi/BAT54SL.pdf"
 			(at 25.4 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5814,7 +5814,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/littelfuse/SRV05-4.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/littelfuse/SRV05-4.pdf"
 			(at 76.2 177.8 0)
 			(hide yes)
 			(show_name no)

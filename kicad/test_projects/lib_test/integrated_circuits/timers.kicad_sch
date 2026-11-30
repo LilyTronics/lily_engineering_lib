@@ -51,7 +51,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/texas_instruments/NE555.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/texas_instruments/NE555.pdf"
 				(at 12.7 -50.8 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -345,7 +345,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/texas_instruments/NE555.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/texas_instruments/NE555.pdf"
 			(at 38.1 86.36 0)
 			(hide yes)
 			(show_name no)

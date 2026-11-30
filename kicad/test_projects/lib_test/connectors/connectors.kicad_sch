@@ -55,7 +55,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/tag_connect/TC2030-IDC_lock.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/tag_connect/TC2030-IDC_lock.pdf"
 				(at -5.08 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -584,7 +584,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/xkb_connectivity/DC-005-5A-2.0.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/xkb_connectivity/DC-005-5A-2.0.pdf"
 				(at 0 -25.4 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -855,7 +855,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/amphenol_fci/86094647113755ELF.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/amphenol_fci/86094647113755ELF.pdf"
 				(at 7.62 -101.6 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3623,7 +3623,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/amphenol_fci/86094648813755V1LF.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/amphenol_fci/86094648813755V1LF.pdf"
 				(at 7.62 -99.06 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6391,7 +6391,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/amphenol_fci/86094648114755V1LF.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/amphenol_fci/86094648114755V1LF.pdf"
 				(at 7.62 -99.06 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -9163,7 +9163,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/samtec/header_tsw_th.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/samtec/header_tsw_th.pdf"
 				(at -5.08 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -9393,7 +9393,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/multicomp/2213S-06G.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/multicomp/2213S-06G.pdf"
 				(at -5.08 -35.56 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -9787,7 +9787,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/multicomp/2211S-MC347.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/multicomp/2211S-MC347.pdf"
 				(at -5.08 -45.72 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10345,7 +10345,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/multicomp/2213S-06G.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/multicomp/2213S-06G.pdf"
 				(at -5.08 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10739,7 +10739,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/PH_series.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/PH_series.pdf"
 				(at -5.08 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10969,7 +10969,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/PH_series.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/PH_series.pdf"
 				(at -5.08 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11199,7 +11199,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/VH_series.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/VH_series.pdf"
 				(at -5.08 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11429,7 +11429,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/XH_series.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/XH_series.pdf"
 				(at -5.08 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11659,7 +11659,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/PH_series.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/PH_series.pdf"
 				(at -5.08 -27.94 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11930,7 +11930,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/PH_series.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/PH_series.pdf"
 				(at -5.08 -25.4 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -12201,7 +12201,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/PH_series.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/PH_series.pdf"
 				(at -5.08 -27.94 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -12513,7 +12513,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/PH_series.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/PH_series.pdf"
 				(at -5.08 -27.94 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -12825,7 +12825,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/VH_series.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/VH_series.pdf"
 				(at -5.08 -27.94 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -13137,7 +13137,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/PH_series.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/PH_series.pdf"
 				(at -5.08 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -13531,7 +13531,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/PH_series.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/PH_series.pdf"
 				(at -5.08 -35.56 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -13966,7 +13966,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/PH_series.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/PH_series.pdf"
 				(at -5.08 -38.1 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -14445,7 +14445,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/multicomp/2211S-MC347.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/multicomp/2211S-MC347.pdf"
 				(at 5.08 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -14687,7 +14687,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/te_connectivity/5-1814400-x.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/te_connectivity/5-1814400-x.pdf"
 				(at -5.08 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -14973,7 +14973,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/econ_connect/BLG1X15.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/econ_connect/BLG1X15.pdf"
 				(at -5.08 -55.88 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -15739,7 +15739,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/harwin/spring_probe_P13-XX23.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/harwin/spring_probe_P13-XX23.pdf"
 				(at 17.78 12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -15917,7 +15917,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/amphenol_cs/dsub_highdensity.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/amphenol_cs/dsub_highdensity.pdf"
 				(at 7.62 -86.36 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -17887,7 +17887,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/amphenol_cs/dsub_highdensity.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/amphenol_cs/dsub_highdensity.pdf"
 				(at 7.62 -86.36 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -19857,7 +19857,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/phoenix_contact/MKDS_3_5.08.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/phoenix_contact/MKDS_3_5.08.pdf"
 				(at -5.08 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -20087,7 +20087,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/phoenix_contact/MKDS_3_5.08.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/phoenix_contact/MKDS_3_5.08.pdf"
 				(at -5.08 -25.4 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -20358,7 +20358,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/phoenix_contact/MC_1,5_10-G-3,81.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/phoenix_contact/MC_1,5_10-G-3,81.pdf"
 				(at -5.08 -45.72 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -20912,7 +20912,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/multicomp/USB-B-S-RA.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/multicomp/USB-B-S-RA.pdf"
 				(at -11.43 -40.64 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -21220,7 +21220,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/gct/USB4105.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/gct/USB4105.pdf"
 				(at -12.7 -78.74 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -21754,7 +21754,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/rean/RCJ6FA-H.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/rean/RCJ6FA-H.pdf"
 				(at -10.16 -38.1 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -22348,7 +22348,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/phoenix_contact/MKDS_3_5.08.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/phoenix_contact/MKDS_3_5.08.pdf"
 			(at 198.12 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -22498,7 +22498,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/PH_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/PH_series.pdf"
 			(at 20.32 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -22648,7 +22648,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/multicomp/2213S-06G.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/multicomp/2213S-06G.pdf"
 			(at 109.22 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -22807,7 +22807,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/PH_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/PH_series.pdf"
 			(at 83.82 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -22972,7 +22972,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/VH_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/VH_series.pdf"
 			(at 33.02 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -23119,7 +23119,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/te_connectivity/5-1814400-x.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/te_connectivity/5-1814400-x.pdf"
 			(at 261.62 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -23370,7 +23370,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/econ_connect/BLG1X15.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/econ_connect/BLG1X15.pdf"
 			(at 147.32 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -23556,7 +23556,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/PH_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/PH_series.pdf"
 			(at 45.72 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -23709,7 +23709,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/amphenol_fci/86094647113755ELF.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/amphenol_fci/86094647113755ELF.pdf"
 			(at 27.94 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -24042,7 +24042,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/rean/RCJ6FA-H.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/rean/RCJ6FA-H.pdf"
 			(at 236.22 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -24204,7 +24204,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/amphenol_fci/86094648813755V1LF.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/amphenol_fci/86094648813755V1LF.pdf"
 			(at 53.34 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -24537,7 +24537,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/harwin/spring_probe_P13-XX23.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/harwin/spring_probe_P13-XX23.pdf"
 			(at 274.32 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -24681,7 +24681,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/PH_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/PH_series.pdf"
 			(at 20.32 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -24834,7 +24834,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/amphenol_cs/dsub_highdensity.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/amphenol_cs/dsub_highdensity.pdf"
 			(at 116.84 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -25110,7 +25110,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/multicomp/2211S-MC347.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/multicomp/2211S-MC347.pdf"
 			(at 121.92 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -25281,7 +25281,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/multicomp/2213S-06G.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/multicomp/2213S-06G.pdf"
 			(at 134.62 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -25440,7 +25440,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/multicomp/2211S-MC347.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/multicomp/2211S-MC347.pdf"
 			(at 170.18 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -25587,7 +25587,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/tag_connect/TC2030-IDC_lock.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/tag_connect/TC2030-IDC_lock.pdf"
 			(at 259.08 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -25691,7 +25691,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/amphenol_cs/dsub_highdensity.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/amphenol_cs/dsub_highdensity.pdf"
 			(at 142.24 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -25967,7 +25967,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/phoenix_contact/MC_1,5_10-G-3,81.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/phoenix_contact/MC_1,5_10-G-3,81.pdf"
 			(at 210.82 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -26138,7 +26138,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/PH_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/PH_series.pdf"
 			(at 45.72 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -26285,7 +26285,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/samtec/header_tsw_th.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/samtec/header_tsw_th.pdf"
 			(at 109.22 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -26432,7 +26432,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/xkb_connectivity/DC-005-5A-2.0.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/xkb_connectivity/DC-005-5A-2.0.pdf"
 			(at 266.7 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -26582,7 +26582,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/PH_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/PH_series.pdf"
 			(at 33.02 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -26732,7 +26732,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/gct/USB4105.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/gct/USB4105.pdf"
 			(at 205.74 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -26924,7 +26924,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/PH_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/PH_series.pdf"
 			(at 58.42 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -27083,7 +27083,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/PH_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/PH_series.pdf"
 			(at 20.32 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -27230,7 +27230,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/phoenix_contact/MKDS_3_5.08.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/phoenix_contact/MKDS_3_5.08.pdf"
 			(at 198.12 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -27377,7 +27377,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/amphenol_fci/86094648114755V1LF.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/amphenol_fci/86094648114755V1LF.pdf"
 			(at 78.74 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -27710,7 +27710,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/PH_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/PH_series.pdf"
 			(at 71.12 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -27872,7 +27872,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/multicomp/USB-B-S-RA.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/multicomp/USB-B-S-RA.pdf"
 			(at 234.95 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -28031,7 +28031,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/VH_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/VH_series.pdf"
 			(at 33.02 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -28184,7 +28184,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/jst/XH_series.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/jst/XH_series.pdf"
 			(at 45.72 63.5 0)
 			(hide yes)
 			(show_name no)

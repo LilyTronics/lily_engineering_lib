@@ -51,7 +51,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/myrra/transformers_5VA_pcb.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/myrra/transformers_5VA_pcb.pdf"
 				(at 6.35 -35.56 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -562,7 +562,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/myrra/transformers_5VA_pcb.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/myrra/transformers_5VA_pcb.pdf"
 			(at 44.45 73.66 0)
 			(hide yes)
 			(show_name no)

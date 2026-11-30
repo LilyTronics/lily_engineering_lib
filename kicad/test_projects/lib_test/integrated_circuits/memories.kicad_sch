@@ -54,7 +54,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/microchip/93LC56B.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/microchip/93LC56B.pdf"
 				(at 0 -58.42 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -309,7 +309,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/macronix/MX25L3233F.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/macronix/MX25L3233F.pdf"
 				(at 5.08 -60.96 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -603,7 +603,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/microchip/93LC56B.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/microchip/93LC56B.pdf"
 			(at 30.48 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -762,7 +762,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/macronix/MX25L3233F.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/macronix/MX25L3233F.pdf"
 			(at 73.66 86.36 0)
 			(hide yes)
 			(show_name no)

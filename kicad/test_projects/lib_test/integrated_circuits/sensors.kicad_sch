@@ -51,7 +51,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/analog_devices/ADXL345.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/analog_devices/ADXL345.pdf"
 				(at 12.7 -53.34 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -447,7 +447,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/diodes_incorporated/ZXCT1010.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/diodes_incorporated/ZXCT1010.pdf"
 				(at 5.08 -48.26 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -685,7 +685,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/stmicroelectronics/LM335.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/stmicroelectronics/LM335.pdf"
 				(at 0 -35.56 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -959,7 +959,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/analog_devices/MAX31855.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/analog_devices/MAX31855.pdf"
 				(at 10.16 -43.18 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1247,7 +1247,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/microchip/AT42QT1010.pdf"
+			(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/microchip/AT42QT1010.pdf"
 				(at 12.7 -48.26 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1503,7 +1503,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/analog_devices/ADXL345.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/analog_devices/ADXL345.pdf"
 			(at 38.1 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -1686,7 +1686,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/analog_devices/MAX31855.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/analog_devices/MAX31855.pdf"
 			(at 195.58 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -1851,7 +1851,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/stmicroelectronics/LM335.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/stmicroelectronics/LM335.pdf"
 			(at 127 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -2001,7 +2001,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/microchip/AT42QT1010.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/microchip/AT42QT1010.pdf"
 			(at 160.02 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -2160,7 +2160,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lilytronics.github.io/lily_kicad_lib/datasheets/diodes_incorporated/ZXCT1010.pdf"
+		(property "Datasheet" "https://lilytronics.github.io/lily_engineering_lib/datasheets/diodes_incorporated/ZXCT1010.pdf"
 			(at 81.28 73.66 0)
 			(hide yes)
 			(show_name no)
