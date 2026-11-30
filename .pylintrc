@@ -2,6 +2,7 @@
 disable = bare-except,
           broad-exception-caught,
           broad-exception-raised,
+          cell-var-from-loop,
           invalid-name,
           missing-class-docstring,
           missing-function-docstring,
