@@ -15,6 +15,7 @@
 		"terminal.integrated.env.windows": {
 			"PYTHONPATH": "${workspaceFolder}"
 		},
+		"terminal.integrated.fontSize": 12,
 		"workbench.tree.enableStickyScroll": false
 	}
 }
