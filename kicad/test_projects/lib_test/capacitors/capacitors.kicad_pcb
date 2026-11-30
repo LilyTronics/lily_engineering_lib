@@ -18663,7 +18663,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_ID" "JZ020"
+		(property "Manufacturer_ID" "JZ200"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")

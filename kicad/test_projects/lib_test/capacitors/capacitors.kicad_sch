@@ -15925,7 +15925,7 @@
 					)
 				)
 			)
-			(property "Manufacturer_ID" "JZ020"
+			(property "Manufacturer_ID" "JZ200"
 				(at 0 -25.4 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -24185,7 +24185,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_ID" "JZ020"
+		(property "Manufacturer_ID" "JZ200"
 			(at 45.72 132.08 0)
 			(hide yes)
 			(show_name no)
