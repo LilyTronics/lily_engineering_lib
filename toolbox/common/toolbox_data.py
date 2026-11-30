@@ -14,6 +14,7 @@ KICAD_3D_MODELS_PATH = os.path.join(KICAD_PATH, '3d_models')
 KICAD_TEST_PROJECTS_PATH = os.path.join(KICAD_PATH, 'test_projects')
 KICAD_LIB_TEST_PROJECTS_PATH = os.path.join(KICAD_TEST_PROJECTS_PATH, 'lib_test')
 KICAD_DESIGN_BLOCKS_PATH = os.path.join(KICAD_PATH, 'lily_design_blocks.kicad_blocks')
+KICAD_DATASHEET_BASE_URL = 'https://lilytronics.github.io/lily_engineering_lib/datasheets/'
 
 
 if __name__ == '__main__':
