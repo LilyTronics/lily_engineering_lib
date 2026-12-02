@@ -2,7 +2,7 @@
 Class that checks the library against the ERP database
 """
 
-from toolbox.common.erp_connect import get_components_from_erp
+from toolbox.common.models.erp_connect import get_components_from_erp
 from toolbox.common.parsers.lib_parser import LibParser
 
 
@@ -124,6 +124,6 @@ class ErpChecker:
 
 if __name__ == '__main__':
 
-    from toolbox.common.show_messages import show_messages
+    from toolbox.common.models.show_messages import show_messages
 
     show_messages(ErpChecker.run())

@@ -14,7 +14,6 @@ class DesignChecker:
     PART_MANDATORY_FIELDS = ['Status', 'Manufacturer', 'Manufacturer_ID', 'Lily_ID', 'JLCPCB_ID']
     SKIP_SYMBOL_FIELDS = ['Name', 'Extends']
 
-
     @classmethod
     def run(cls, project_folder):
         report_messages = []
@@ -353,14 +352,17 @@ class DesignChecker:
                                 f'{caller}'
                 })
 
+
 if __name__ == '__main__':
 
     import os
 
     import toolbox.common.toolbox_data as ToolboxData
 
-    from toolbox.common.show_messages import show_messages
+    from toolbox.common.models.show_messages import show_messages
 
 
-    _test_project_folder = os.path.join(ToolboxData.KICAD_TEST_PROJECTS_PATH, 'lib_test', 'capacitors')
+    _test_project_folder = os.path.join(
+        ToolboxData.KICAD_TEST_PROJECTS_PATH, 'lib_test', 'capacitors'
+    )
     show_messages(DesignChecker.run(_test_project_folder))

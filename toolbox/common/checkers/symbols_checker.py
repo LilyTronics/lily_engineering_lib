@@ -271,6 +271,6 @@ class SymbolsChecker:
 
 if __name__ == '__main__':
 
-    from toolbox.common.show_messages import show_messages
+    from toolbox.common.models.show_messages import show_messages
 
     show_messages(SymbolsChecker.run())
