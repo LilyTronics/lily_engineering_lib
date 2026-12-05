@@ -25,7 +25,6 @@ class ErpChecker:
         cls.stdout('Check ERP components against library components')
         report_messages = []
         result = get_components_from_erp(cls.stdout)
-        print(result)
         if not result[0]:
             report_messages.append({
                 'item': 'get components',
