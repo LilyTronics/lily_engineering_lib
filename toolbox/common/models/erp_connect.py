@@ -28,24 +28,22 @@ _FIELDS = [
 ]
 
 
+def _read_config():
+    json_filename = os.path.join(ToolboxData.ROOT_PATH, 'erp_connect.json')
+    if not os.path.isfile(json_filename):
+        raise Exception('No configuration file present')
+
+    with open(json_filename, 'r', encoding='utf-8') as fp:
+        config = json.load(fp)
+    return config
+
 def get_components_from_erp(stdout, filter_value=''):
     filters = []
     if filter_value != '':
         filters.append(['default_code', 'like', filter_value])
     stdout('Reading components from ERP database')
-    json_filename = os.path.join(ToolboxData.ROOT_PATH, 'erp_connect.json')
-    if not os.path.isfile(json_filename):
-        stdout('No configuration file present')
-        return False, []
-
     try:
-        config = json.load(open(json_filename, 'r', encoding='utf-8'))
-    except Exception as e:
-        stdout('Error reading configuration file')
-        stdout(str(e))
-        return False, []
-
-    try:
+        config = _read_config()
         common = xmlrpc.client.ServerProxy(f'{config['url']}/xmlrpc/2/common')
         uid = common.authenticate(config['database'], config['username'], config['password'], {})
         models = xmlrpc.client.ServerProxy(f'{config['url']}/xmlrpc/2/object')
@@ -60,26 +58,15 @@ def get_components_from_erp(stdout, filter_value=''):
 
 def update_record_in_erp(stdout, product_id: int, data: dict):
     stdout('Update record')
-    json_filename = os.path.join(ToolboxData.ROOT_PATH, 'erp_connect.json')
-    if not os.path.isfile(json_filename):
-        stdout('No configuration file present')
-        return False
-
     try:
-        config = json.load(open(json_filename, 'r', encoding='utf-8'))
-    except Exception as e:
-        stdout('Error reading configuration file')
-        stdout(str(e))
-        return False
-
-    try:
+        config = _read_config()
         common = xmlrpc.client.ServerProxy(f'{config['url']}/xmlrpc/2/common')
         uid = common.authenticate(config['database'], config['username'], config['password'], {})
         models = xmlrpc.client.ServerProxy(f'{config['url']}/xmlrpc/2/object')
         success = models.execute_kw(config['database'], uid, config['password'], 'product.template',
                                     'write', [[product_id], data])
     except Exception as e:
-        stdout('Error reading records')
+        stdout('Error updating record')
         stdout(str(e))
         return False
 
