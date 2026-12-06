@@ -9,6 +9,26 @@
 				"command": "C:\\Workspace\\git_projects\\lily_engineering_lib"
 			},
 			{
+				"name": "Datasheets",
+				"icon": "folder.png",
+				"command": "list_files:C:\\Workspace\\git_projects\\lily_engineering_lib\\docs\\datasheets"
+			},
+			{
+				"name": "Test Projects",
+				"icon": "folder.png",
+				"command": "list_files:C:\\Workspace\\git_projects\\lily_engineering_lib\\kicad\\test_projects;*.kicad_pro"
+			},
+			{
+				"name": "KiCad Templates",
+				"icon": "folder.png",
+				"command": "list_files:C:\\Workspace\\git_projects\\lily_engineering_lib\\kicad\\lily_templates"
+			},
+			{
+				"name": "Design blocks",
+				"icon": "folder.png",
+				"command": "list_files:C:\\Workspace\\git_projects\\lily_engineering_lib\\kicad\\lily_design_blocks.kicad_blocks"
+			},
+			{
 				"name": "VS Code",
 				"icon": "vs_code.png",
 				"command": "C:\\Workspace\\git_projects\\lily_engineering_lib\\lily_engineering_lib.code-workspace"
