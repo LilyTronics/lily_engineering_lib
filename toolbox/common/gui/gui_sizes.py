@@ -3,7 +3,7 @@ GUI sizes container.
 """
 
 BOX_SPACING = 5
-GRID_SPACING = (10, 10)
+GRID_SPACING = 10
 
 WIDTH_SMALL = (40, -1)
 WIDTH_MEDIUM = (80, -1)
