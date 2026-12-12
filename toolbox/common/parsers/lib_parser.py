@@ -16,7 +16,7 @@ class LibParser:
     ]
 
     @classmethod
-    def get_symbols(cls):
+    def get_symbols(cls, parts_only=False):
         cls.stdout(f'Read symbols library: {ToolboxData.KICAD_SYMBOLS_LIB_PATH}')
         with open(ToolboxData.KICAD_SYMBOLS_LIB_PATH, 'r', encoding='utf-8') as fp:
             lines = fp.readlines()
@@ -44,7 +44,8 @@ class LibParser:
                     if (property_name != '' and property_name not in fields and
                             property_name not in cls.SYMBOL_IGNORE_FIELDS):
                         fields.append(property_name)
-                symbols.append(symbol)
+                if (not parts_only) or (parts_only and 'Lily_ID' in symbol):
+                    symbols.append(symbol)
             i += 1
         return symbols
 
