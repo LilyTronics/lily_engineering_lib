@@ -7,8 +7,12 @@ disable = bare-except,
           missing-class-docstring,
           missing-function-docstring,
           too-few-public-methods,
+          too-many-branches,
           too-many-instance-attributes,
-          too-many-locals
+          too-many-locals,
+          too-many-nested-blocks,
+          too-many-statements,
+          ungrouped-imports
 
 [TYPECHECK]
 ignored-modules = PySide6
