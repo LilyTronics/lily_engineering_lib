@@ -3,10 +3,9 @@ Shows messages from the checkers in a table.
 """
 
 
-def show_messages(messages):
-    max_line_length = 200
-
-    print(f'{len(messages)} messages')
+def show_messages(messages, max_line_length=150, print_output=True):
+    output = []
+    output.append(f'{len(messages)} messages')
 
     if len(messages) > 0:
         max_item = max(len(m['item']) for m in messages)
@@ -18,9 +17,9 @@ def show_messages(messages):
         separator = f'+{'-' * (max_item + 2)}+{'-' * (max_msg + 2)}+'
 
         # Print table
-        print(separator)
-        print(f'| {'item'.ljust(max_item)} | {'message'.ljust(max_msg)} |')
-        print(separator)
+        output.append(separator)
+        output.append(f'| {'item'.ljust(max_item)} | {'message'.ljust(max_msg)} |')
+        output.append(separator)
         for m in messages:
             message = m['message'].ljust(max_msg)
             parts = []
@@ -31,14 +30,21 @@ def show_messages(messages):
                 parts.append(message[:pos])
                 message = message[pos + 1:]
             # Start with item
-            print(f'| {m['item'].ljust(max_item)} |', end='')
+            line = f'| {m['item'].ljust(max_item)} |'
             # Add parts
             for part in parts:
-                print(f' {part.ljust(max_msg)} |')
-                print(f'| {''.ljust(max_item)} |', end='')
+                line += f' {part.ljust(max_msg)} |'
+                output.append(line)
+                line = f'| {''.ljust(max_item)} |'
             # Add remaining message or complete message if there were no parts
-            print(f' {message.ljust(max_msg)} |')
-        print(separator)
+            line += f' {message.ljust(max_msg)} |'
+            output.append(line)
+        output.append(separator)
+
+    if print_output:
+        print('\n'.join(output))
+
+    return output
 
 
 if __name__ == '__main__':
@@ -48,7 +54,7 @@ if __name__ == '__main__':
         { 'item': 'another item', 'message': 'There is another message'},
         { 'item': 'this item has a long message',
           'message': 'This message is very long and should be properly wrapped so that we can see '
-                     'it correctly in the terminal without the need for constantly resizing the'
+                     'it correctly in the terminal without the need for constantly resizing the '
                      'terminal'},
     ]
     show_messages(test_messages)
