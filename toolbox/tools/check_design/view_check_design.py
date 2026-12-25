@@ -21,6 +21,7 @@ import toolbox.common.gui.gui_sizes as GuiSizes
 
 from toolbox.common.checkers.design_checker import DesignChecker
 from toolbox.common.gui.console_widget import ConsoleWidget
+from toolbox.common.gui.dialogs import show_message_box
 
 
 class ViewCheckDesign(QWidget):
@@ -76,24 +77,29 @@ class ViewCheckDesign(QWidget):
             self._txt_path.setText(filename)
 
     def _btn_check_click(self):
-        self._model.removeRows(0, self._model.rowCount())
-        design_filename = Path(self._txt_path.text().strip())
-        if design_filename.is_file():
-            DesignChecker.stdout = self._console.write
-            self._console.clear()
-            results = DesignChecker.run(design_filename.parent)
-            self._console.write(f'\n{len(results)} messages')
-            for result in results:
-                row = []
-                for key in self._HEADERS:
-                    value = result.get(key, 'undefined')
-                    row.append(QStandardItem(str(value)))
-                self._model.appendRow(row)
-        self._table.horizontalHeader().setStretchLastSection(False)
-        self._table.resizeColumnsToContents()
-        for col in range(self._model.columnCount()):
-            self._table.setColumnWidth(col, self._table.columnWidth(col) + 15)
-        self._table.horizontalHeader().setStretchLastSection(True)
+        try:
+            self._model.removeRows(0, self._model.rowCount())
+            design_filename = Path(self._txt_path.text().strip())
+            if design_filename.is_file():
+                DesignChecker.stdout = self._console.write
+                self._console.clear()
+                results = DesignChecker.run(design_filename.parent)
+                self._console.write(f'\n{len(results)} messages')
+                for result in results:
+                    row = []
+                    for key in self._HEADERS:
+                        value = result.get(key, 'undefined')
+                        row.append(QStandardItem(str(value)))
+                    self._model.appendRow(row)
+            self._table.horizontalHeader().setStretchLastSection(False)
+            self._table.resizeColumnsToContents()
+            for col in range(self._model.columnCount()):
+                self._table.setColumnWidth(col, self._table.columnWidth(col) + 15)
+            self._table.horizontalHeader().setStretchLastSection(True)
+        except Exception as e:
+            show_message_box(
+                self, 'warning', 'Check design', f'Error checking design:\n{str(e)}'
+            )
 
 
 if __name__ == '__main__':
