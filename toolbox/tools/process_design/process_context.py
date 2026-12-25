@@ -19,28 +19,42 @@ from toolbox.tools.process_design.process_options import ProcessOptions
 class ProcessContext:
     timestamp: str
     project_folder: str = ''
+    design_filename: str = ''
     design_name: str = ''
     sch_filename: str = ''
     pcb_filename: str = ''
     pca_folder: str = ''
     output_folder: str = ''
-    outputs: tuple = field(default_factory=tuple)
+    output_options: tuple = field(default_factory=tuple)
     bom_options: tuple = field(default_factory=tuple)
+
+    def __repr__(self):
+        output = ''
+        output += f'Timestamp      : {self.timestamp}\n'
+        output += f'Project folder : {self.project_folder}\n'
+        output += f'Design filename: {self.design_filename}\n'
+        output += f'Design name    : {self.design_name}\n'
+        output += f'SCH filename   : {self.sch_filename}\n'
+        output += f'PCB filename   : {self.pcb_filename}\n'
+        output += f'PCA folder     : {self.pca_folder}\n'
+        output += f'Output folder  : {self.output_folder}\n'
+        output += f'Output options : {', '.join(self.output_options)}\n'
+        output += f'BOM options    : {', '.join(self.bom_options)}\n'
+        return output
 
 
 def test_context():
-    design_filename = os.path.join(
+    context = ProcessContext(timestamp=datetime.now().strftime("%Y%m%d"))
+    context.design_filename = os.path.join(
         ToolboxData.KICAD_TEST_PROJECTS_PATH, 'multi_channel', 'multi_channel.kicad_pro'
     )
-
-    context = ProcessContext(timestamp=datetime.now().strftime("%Y%m%d"))
-    context.sch_filename = design_filename.replace('.kicad_pro', '.kicad_sch')
-    context.pcb_filename = design_filename.replace('.kicad_pro', '.kicad_pcb')
-    context.project_folder = os.path.dirname(design_filename)
+    context.project_folder = os.path.dirname(context.design_filename)
+    context.design_name = os.path.basename(context.design_filename).replace('.kicad_pro', '')
+    context.sch_filename = context.design_filename.replace('.kicad_pro', '.kicad_sch')
+    context.pcb_filename = context.design_filename.replace('.kicad_pro', '.kicad_pcb')
     context.pca_folder = os.path.join(context.project_folder, 'PCA_TEST')
     context.output_folder = os.path.join(context.pca_folder, 'output')
-    context.design_name = os.path.basename(design_filename).replace('.kicad_pro', '')
-    context.outputs = ProcessOptions.OUTPUT_OPTIONS
+    context.output_options = ProcessOptions.OUTPUT_OPTIONS
     context.bom_options = ProcessOptions.BOM_OPTIONS
 
     if not os.path.exists(context.pca_folder):

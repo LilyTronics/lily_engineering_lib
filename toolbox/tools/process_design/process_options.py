@@ -10,12 +10,12 @@ class ProcessOptions:
 
     OUTPUT_OPTIONS = (
         'Schematics to PDF',
-        'Bill of materials (BOM)',
+        'Bill of materials',
         'Gerbers and drill data',
         'Position data',
         'PCB placement to PDF',
         'ODB+',
-        'PCB 3D model (step)'
+        'PCB 3D model'
     )
 
     BOM_OPTIONS = (
